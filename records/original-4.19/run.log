@@ -1,0 +1,23 @@
+'Contract.independent_compile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.audited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.spaced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.mixed_ok' does not depend on any axioms
+'Contract.no_triangle' depends on axioms: [propext, Quot.sound]
+'Contract.no_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.no_flat_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.eq_fails' depends on axioms: [propext]
+'Contract.ext_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.comp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.strat_iff_signed' depends on axioms: [propext, Quot.sound]
+'Contract.of_signed' depends on axioms: [propext, Quot.sound]
+'Contract.nf_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.DB.Derives.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.allI' does not depend on any axioms
+'Contract.allE' does not depend on any axioms
+'Contract.leibniz_under_binder' does not depend on any axioms
+'Contract.refute_bad_scheme' depends on axioms: [propext]
+'Contract.rejects_bad_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.diagonal_possible' does not depend on any axioms
+'Contract.no_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]

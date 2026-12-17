@@ -1,0 +1,4 @@
+Exhaustive results through label 15 {'max_depth': 7, 'nonempty_selections': 65535, 'nontrivial_restorations': 16383, 'orbit_recurrences': 294908, 'ray_checks': 360440, 'shared_gap_endpoints': 8178, 'skip_zero': 16383}
+Intentionally false variants detected {'assume_positive_boundary': 16278, 'forget_zero_replacement': 16383, 'lower_radius_instead_of_upper': 278553, 'one_late_lift': 16383, 'reverse_shift': 245626}
+Large-window stress passed for 412 selections and 1024 successive shared-gap deletions.
+PASS

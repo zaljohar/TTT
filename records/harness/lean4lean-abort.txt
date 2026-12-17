@@ -1,0 +1,33 @@
+lean4lean exit=-6 seconds=12.9
+tool_sha256 baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97
+input_sha256 fb4986e7f3c880d3b7e619596245a6c7bf4ab65555fcf5716f08670a95d234c5
+PANIC at _private.Lean.Environment.0.Lean.EnvExtension.getStateImpl Lean.Environment:1376:4: invalid environment extension has been accessed
+backtrace:
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x14b7d15) [0x557c86323d15]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x14aec97) [0x557c8631ac97]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x14aed7b) [0x557c8631ad7b]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x655eff) [0x557c854c1eff]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x6a6b2e) [0x557c85512b2e]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x6acc22) [0x557c85518c22]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x14bd489) [0x557c86329489]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x6aec95) [0x557c8551ac95]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x6af3fd) [0x557c8551b3fd]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x6af299) [0x557c8551b299]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x6af3fd) [0x557c8551b3fd]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x6af3ec) [0x557c8551b3ec]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x6af3ec) [0x557c8551b3ec]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x6b0265) [0x557c8551c265]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x509660) [0x557c85375660]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x50bb9b) [0x557c85377b9b]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x50d4de) [0x557c853794de]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x50e7c8) [0x557c8537a7c8]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x50e75b) [0x557c8537a75b]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x50e75b) [0x557c8537a75b]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x50e75b) [0x557c8537a75b]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x50e75b) [0x557c8537a75b]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x5109a4) [0x557c8537c9a4]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x42c092) [0x557c85298092]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x14662c7) [0x557c862d22c7]
+/workspace/scratch/c34801fdc351/locks/tools36/bin/lean4lean(+0x146693a) [0x557c862d293a]
+/lib/x86_64-linux-gnu/libc.so.6(+0x9273b) [0x7efcf5e8b73b]
+/lib/x86_64-linux-gnu/libc.so.6(+0x1104f8) [0x7efcf5f094f8]

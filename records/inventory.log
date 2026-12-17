@@ -1,0 +1,21 @@
+frozen/statements.ndjson
+  counts {'axiom': 4, 'ctors': 422, 'def': 2813, 'inductive': 347, 'opaque': 2, 'quot': 4, 'recs': 349, 'thm': 5471, 'types': 347}
+  axiom names ['propext', 'Classical.choice', 'Quot.sound', 'sorryAx']
+  expanded constant records 9412
+  top-level declaration objects 8641
+  top-level objects with Quot grouped 8638
+  top-level objects excluding Quot 8637
+frozen/proof.ndjson
+  counts {'axiom': 3, 'ctors': 534, 'def': 3842, 'inductive': 432, 'opaque': 2, 'quot': 4, 'recs': 434, 'thm': 7886, 'types': 432}
+  axiom names ['propext', 'Classical.choice', 'Quot.sound']
+  expanded constant records 13137
+  top-level declaration objects 12169
+  top-level objects with Quot grouped 12166
+  top-level objects excluding Quot 12165
+frozen/altered-control.ndjson
+  counts {'axiom': 4, 'ctors': 422, 'def': 2813, 'inductive': 347, 'opaque': 2, 'quot': 4, 'recs': 349, 'thm': 5471, 'types': 347}
+  axiom names ['propext', 'Classical.choice', 'Quot.sound', 'sorryAx']
+  expanded constant records 9412
+  top-level declaration objects 8641
+  top-level objects with Quot grouped 8638
+  top-level objects excluding Quot 8637

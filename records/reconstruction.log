@@ -1,0 +1,19 @@
+Reconstructing sources in /workspace/scratch/c34801fdc351/locks/release/TTT-Direct-Omega-Audited/recheck.E9oC98D3
+Frozen baseline from archived v1.0.0. 27 target statements
+patching file Direct/Coding.lean
+patching file Direct/Compatibility.lean
+patching file Direct/GraphLaws.lean
+patching file Direct/Power.lean
+patching file Direct/Profiles.lean
+patching file Direct/Coding.lean
+patching file Direct/Compatibility.lean
+patching file Direct/GraphLaws.lean
+patching file Direct/Power.lean
+patching file Direct/Profiles.lean
+PASS 44 proof modules reproduced by applying the supplied patch to the original release.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Altered.lean:17:8: warning: declaration uses `sorry`
+112c87dabe0cb081f0a5a7d7b7ee4128701e53ac65cac531c6599dd4598387a7  work/spec.ndjson
+d9ac19a74a204893e5f8c05df3ae888ee50e0a9278974bef69eec00a1f169808  work/altered.ndjson
+PASS both challenge files reproduced byte for byte.

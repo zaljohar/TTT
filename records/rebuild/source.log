@@ -1,0 +1,55 @@
+'Direct.end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 1498 entries, 17 duplicate occurrences, 1481 distinct
+PASS full axiom scan of local declaration roots. 12809 visited.
+PASS Direct.ttt_exists 
+PASS Direct.ttt4_eight 
+PASS Direct.ttt_ordered 
+PASS Direct.end_to_end 
+PASS Direct.nf_consistent 
+PASS Direct.ramsey_consistent 
+PASS Direct.DB.Derives.sound 
+PASS Spec (23 axiom reports)
+PASS Hostile (5 axiom reports)
+PASS Supports (2 axiom reports)
+PASS SameModel (7 axiom reports)
+PASS Stages (4 axiom reports)
+PASS Reductions (6 axiom reports)
+Exhaustive results through label 15 {'max_depth': 7, 'nonempty_selections': 65535, 'nontrivial_restorations': 16383, 'orbit_recurrences': 294908, 'ray_checks': 360440, 'shared_gap_endpoints': 8178, 'skip_zero': 16383}
+Intentionally false variants detected {'assume_positive_boundary': 16278, 'forget_zero_replacement': 16383, 'lower_radius_instead_of_upper': 278553, 'one_late_lift': 16383, 'reverse_shift': 245626}
+Large-window stress passed for 412 selections and 1024 successive shared-gap deletions.
+PASS
+Covered 1498 safe local declaration occurrences, 1481 distinct names, 44 modules.
+THEOREM Direct.end_to_end
+THEOREM Direct.ttt_ordered
+THEOREM Direct.nat_models
+THEOREM Direct.nat_nf
+THEOREM Direct.nat_ttt
+THEOREM Direct.ttt4_exists
+THEOREM Direct.ttt_all_restrictions
+THEOREM Direct.ttt4_eight
+THEOREM Direct.ttt_finite_exists
+THEOREM Direct.ttt_exists
+THEOREM Direct.nf_exists
+THEOREM Direct.nf_consistent
+THEOREM Direct.ramsey_nf
+THEOREM Direct.ramsey_consistent
+THEOREM Direct.shift_model
+THEOREM Direct.Rays.tangled
+THEOREM Direct.Rays.matchRanks
+THEOREM Direct.Coding.exact_stabilizer
+THEOREM Direct.Locality.conjugate
+THEOREM Direct.Atlas.windows
+THEOREM Direct.Windows.ttt
+THEOREM Direct.nf_of_ttt
+THEOREM Direct.DB.Derives.sound
+THEOREM Direct.Diagnostics.rank_one_exception
+THEOREM Direct.Diagnostics.no_perfect_matching
+THEOREM Direct.NF.deBruijn
+THEOREM Direct.erase_types
+Matched 27 distinct target theorems.
+AXIOM propext
+AXIOM Classical.choice
+AXIOM Quot.sound
+Matched 13137 types and 11730 bodies, 3 axioms.
+7eeee39d570b6d5fab2b10269cc6f0f9010c9843d08122931c225f0ad2353998  /workspace/scratch/c34801fdc351/locks/release/TTT-Direct-Omega-Audited/recheck.hh46dCyk/proof.ndjson
+The rebuilt export is byte-identical to the supplied proof export.

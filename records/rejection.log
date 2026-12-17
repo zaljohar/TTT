@@ -1,0 +1,24 @@
+Original SHA-256 7eeee39d570b6d5fab2b10269cc6f0f9010c9843d08122931c225f0ad2353998
+Control replaces Direct.end_to_end proof by 0 : Nat 1044559 -> 450
+Run negative input fb4986e7f3c880d3b7e619596245a6c7bf4ab65555fcf5716f08670a95d234c5
+leanchecker exit=1 seconds=9.3 Add j 1) (DFunLike.coe f x) (DFunLike.coe f y)) (E i j x y))
+            (And (Direct.NF fun x y => E 0 1 x (DFunLike.coe f y))
+              (And (Direct.DB.Model fun x y => E 0 1 x (DFunLike.coe f y))
+                (Not (Direct.DB.Derives List.nil Direct.DB.Formula.bot))))))
+
+leanchecker-paranoid exit=1 seconds=11.6 t.Prelude.4130297703._hygCtx.8.Init.Prelude.4130297703._hygCtx._hyg.19 : Nat) => Nat) (EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} Nat Nat) Nat Nat (Equiv.instEquivLike.{1, 1} Nat Nat)) f y))) (Not (Direct.DB.Derives (List.nil.{0} Direct.DB.Formula) Direct.DB.Formula.bot))))))))
+
+lean4lean exit=1 seconds=12.4 t.Prelude.4130297703._hygCtx.8.Init.Prelude.4130297703._hygCtx._hyg.19 : Nat) => Nat) (EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} Nat Nat) Nat Nat (Equiv.instEquivLike.{1, 1} Nat Nat)) f y))) (Not (Direct.DB.Derives (List.nil.{0} Direct.DB.Formula) Direct.DB.Formula.bot))))))))
+
+nanoda_bin exit=101 seconds=6.7 
+thread 'main' (26) panicked at src/tc.rs:955:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+con-leche exit=1 seconds=19.4 tive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: invalid: type mismatch in theorem Direct.end_to_end [at theorem Direct.end_to_end, fold position 12194] (--verified) t=19.3s
+
+con-ron exit=1 seconds=15.7 con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: rejected: type mismatch in declaration [at thm Direct.end_to_end, fold position 12194] (--verified) t=15.585s
+
+PASS negative leanchecker, leanchecker-paranoid, lean4lean, nanoda_bin, con-leche, con-ron

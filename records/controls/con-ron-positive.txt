@@ -1,0 +1,5 @@
+con-ron exit=0 seconds=16.0
+tool_sha256 4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef
+input_sha256 7eeee39d570b6d5fab2b10269cc6f0f9010c9843d08122931c225f0ad2353998
+con-ron: accepted 12165 declarations (--verified)
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)

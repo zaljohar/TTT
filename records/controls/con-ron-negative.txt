@@ -1,0 +1,5 @@
+con-ron exit=1 seconds=15.7
+tool_sha256 4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef
+input_sha256 fb4986e7f3c880d3b7e619596245a6c7bf4ab65555fcf5716f08670a95d234c5
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: rejected: type mismatch in declaration [at thm Direct.end_to_end, fold position 12194] (--verified) t=15.585s

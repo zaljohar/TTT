@@ -1,0 +1,4 @@
+leanchecker exit=0 seconds=9.8
+tool_sha256 2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798
+input_sha256 7eeee39d570b6d5fab2b10269cc6f0f9010c9843d08122931c225f0ad2353998
+Lean default kernel accepts the solution

@@ -1,0 +1,4 @@
+lean4lean exit=0 seconds=12.7
+tool_sha256 baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97
+input_sha256 7eeee39d570b6d5fab2b10269cc6f0f9010c9843d08122931c225f0ad2353998
+checked 12166 declarations

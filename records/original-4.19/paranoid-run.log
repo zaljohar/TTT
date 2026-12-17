@@ -1,0 +1,13 @@
+Lean 4.36.0 Linux x86_64 leanchecker-paranoid binary SHA256 cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6
+NDJSON SHA256 6d467272b4e39e67770bee491c8a2cd5a46c247dffbfa101c04825afccf3e338
+{"meta":{"lean":{"version":"4.19.0","githash":"6caaee842e9495688c1567e78c0e68dbb96942aa"},"format":{"version":"3.1.0"},"exporter":{"version":"3.1.0","name":"lean4export"}}}
+Running leanchecker-paranoid --from-export on the supplied NDJSON
+Lean default kernel accepts the solution
+PASS leanchecker-paranoid --from-export (exit 0)
+Temporary negative control on Direct.end_to_end, changing proof ID 842235 to statement ID 842101
+Lean default kernel rejects the solution: while replaying declaration 'Direct.end_to_end':
+(kernel) declaration type mismatch, 'Direct.end_to_end' has type
+  Prop
+but it is expected to have type
+  Exists.{1} (Nat -> Nat -> Nat -> Nat -> Prop) (fun (E : Nat -> Nat -> Nat -> Nat -> Prop) => Exists.{1} (Equiv.{1, 1} Nat Nat) (fun (f : Equiv.{1, 1} Nat Nat) => And (Direct.TTT.{0} Nat E) (And (forall (n : Nat) (d : Nat) (b : (Fin n) -> Nat), (StrictMono.{0, 0} (Fin n) Nat (PartialOrder.toPreorder.{0} (Fin n) (Fin.instPartialOrder n)) Nat.instPreorder b) -> (Direct.FiniteTTT.{0} Nat n d (fun (i : Fin n) (j : Fin n) => E (b i) (b j)))) (And (forall (i : Nat) (j : Nat) (x : Nat) (y : Nat), Iff (E (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) i (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) j (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) (DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat Nat) Nat (fun (x._@.Init.Prelude._hyg.3040 : Nat) => Nat) (Equiv.instFunLike.{1, 1} Nat Nat) f x) (DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat Nat) Nat (fun (x._@.Init.Prelude._hyg.3040 : Nat) => Nat) (Equiv.instFunLike.{1, 1} Nat Nat) f y)) (E i j x y)) (And (Direct.NF.{0} Nat (fun (x : Nat) (y : Nat) => E (OfNat.ofNat.{0} Nat 0 (instOfNatNat 0)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) x (DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat Nat) Nat (fun (x._@.Init.Prelude._hyg.3040 : Nat) => Nat) (Equiv.instFunLike.{1, 1} Nat Nat) f y))) (And (Direct.DB.Model.{0} Nat (fun (x : Nat) (y : Nat) => E (OfNat.ofNat.{0} Nat 0 (instOfNatNat 0)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) x (DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} Nat Nat) Nat (fun (x._@.Init.Prelude._hyg.3040 : Nat) => Nat) (Equiv.instFunLike.{1, 1} Nat Nat) f y))) (Not (Direct.DB.Derives (List.nil.{0} Direct.DB.Formula) Direct.DB.Formula.bot))))))))
+PASS negative control rejected at type checking (exit 1)
