@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Direct",
+  "solution_module": "Direct",
+  "theorem_names": [
+    "Direct.end_to_end",
+    "Direct.ttt_ordered",
+    "Direct.nat_models",
+    "Direct.nat_nf",
+    "Direct.nat_ttt",
+    "Direct.ttt4_exists",
+    "Direct.ttt_all_restrictions",
+    "Direct.ttt4_eight",
+    "Direct.ttt_finite_exists",
+    "Direct.ttt_exists",
+    "Direct.nf_exists",
+    "Direct.nf_consistent",
+    "Direct.ramsey_nf",
+    "Direct.ramsey_consistent",
+    "Direct.shift_model",
+    "Direct.Rays.tangled",
+    "Direct.Rays.matchRanks",
+    "Direct.Coding.exact_stabilizer",
+    "Direct.Locality.conjugate",
+    "Direct.Atlas.windows",
+    "Direct.Windows.ttt",
+    "Direct.nf_of_ttt",
+    "Direct.DB.Derives.sound",
+    "Direct.Diagnostics.rank_one_exception",
+    "Direct.Diagnostics.no_perfect_matching",
+    "Direct.NF.deBruijn",
+    "Direct.erase_types"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
