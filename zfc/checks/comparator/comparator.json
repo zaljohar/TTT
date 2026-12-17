@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ZF.EndToEnd",
+  "theorem_names": [
+    "ZF.zfc_proves_con_nf",
+    "ZF.end_to_end",
+    "ZF.Code.Route.zfc_con_nf",
+    "ZF.Code.Route.pure_assembly",
+    "ZF.Code.Route.pure_transfer",
+    "ZF.Code.Route.zfc_all_bounds",
+    "ZF.Beth.pure_construction",
+    "ZF.Beth.pure_bounded_model",
+    "ZF.Beth.zfc_no_nf_refutation"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

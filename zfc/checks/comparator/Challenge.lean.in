@@ -1,0 +1,71 @@
+import ZF.RestoreView
+import ZF.Route
+import ZF.BethStrict
+import ZF.BethStream
+
+/- This is a comparison challenge, never a module of the proof.
+The two construction statements below are fixed here so that the challenge
+does not import ZF.Assembly, ZF.Transfer, ZF.BethProof or ZF.EndToEnd.
+All nine target theorems deliberately have admitted bodies. -/
+
+namespace ZF.Code.Route
+
+theorem pure_assembly : Proves PureZFC Assembly := by sorry
+theorem pure_transfer : Proves PureZFC Transfer := by sorry
+theorem zfc_con_nf : Proves PureZFC NFConsistency := by sorry
+theorem zfc_all_bounds : Proves PureZFC Finite.AllBounds := by sorry
+
+end ZF.Code.Route
+
+namespace ZF.Beth
+open Code Stage
+variable {M : Type} (s : Str M)
+set_option maxRecDepth 60000
+set_option maxHeartbeats 65000000
+
+def SmallAssembly (L N H b f W E : M) :=
+  s.mem N L ∧ s.mem H L ∧ s.mem b L ∧ s.mem f L ∧ s.mem W L ∧ s.mem E L ∧
+  TreeRec.Good s H ∧ Canonical s H b ∧ Ranks.Iso s b f ∧ Ultra.Inh s W ∧
+  Realizations s b f W E ∧ EveryChain s H b W E ∧
+  ∃ R P F J T g G A S K U,
+    s.mem R L ∧ s.mem P L ∧ s.mem F L ∧ s.mem J L ∧ s.mem T L ∧ s.mem g L ∧
+    s.mem G L ∧ s.mem A L ∧ s.mem S L ∧ s.mem K L ∧ s.mem U L ∧
+    Ray.Built s N R P F J W T ∧ Ray.UpIso s W T g ∧ Ray.Automorphisms s W T G A ∧
+    Tower.Family s G W A S K ∧ Tower.Profiles s N W G A S K ∧
+    Tower.CommonRanks s N W G A S K U ∧ Restore.Bounds s N W K ∧ Restore.Gaps s N W G K
+
+def SmallDatabase (L H : M) :=
+  ∃ d, s.mem d L ∧ Code.Closed s (store s d) ∧ ¬ (store s d).pr (o s) (o s) ∧
+  (∀ z, Code.Closed s (store s z) → ∀ t, s.mem t d → s.mem t z) ∧
+  (∀ t, s.mem t d ↔ s.mem t H ∧ Code.Finite.Reach s H t)
+
+def WithinFour :=
+  ∃ N B C D L H b f W E Q, Four s N B C D L ∧
+    (∀ x, s.mem x L → Hereditary s D x ∧ ZF.Beth.H s L x) ∧ SmallAssembly s L N H b f W E ∧
+    (∃ I G U S A T V F p R r, InBlock s L I G U S A T V F Q p R r ∧
+      StreamData s N H b W I G U S A T V F Q p R r) ∧
+    BoundedModel s L H b Q ∧ SmallDatabase s L H
+
+def constructionSentence : Sentence WithinFour := by reify_fo
+def Construction := purify constructionSentence.form
+
+theorem pure_construction : Proves PureZFC Construction := by sorry
+theorem pure_bounded_model : Proves PureZFC BoundedExistence := by sorry
+theorem zfc_no_nf_refutation : Proves PureZFC NoNFRefutation := by sorry
+
+end ZF.Beth
+
+namespace ZF
+
+theorem zfc_proves_con_nf : Proves PureZFC Code.NFConsistency := by sorry
+
+theorem end_to_end :
+    Proves PureZFC Code.Route.Assembly ∧
+    Proves PureZFC Code.Route.Transfer ∧
+    Proves PureZFC Beth.Construction ∧
+    Proves PureZFC Beth.BoundedExistence ∧
+    Proves PureZFC Code.NFConsistency ∧
+    Proves PureZFC Code.NoNFRefutation ∧
+    Proves PureZFC Code.Finite.AllBounds := by sorry
+
+end ZF
