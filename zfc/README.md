@@ -18,6 +18,14 @@ The repository root retains the original [Direct proof](../Direct.lean) and its 
 - [BethProof](ZF/BethProof.lean) and [EndToEnd](ZF/EndToEnd.lean) give the second route through a bounded construction and internal soundness. Four iterations of the union of finite power-set stages give the hereditary bound associated with $\beth_{\omega\cdot4}$. The bound applies to the specified construction data. The statement does not assert that the entire hereditary-size class models ZFC. [ReadBound](ZF/ReadBound.lean) concerns external calibration.
 - [Rules](ZF/Rules.lean) and [Least](ZF/Least.lean) specify derivability for NF. The consistency sentence requires a closed database omitting falsity from the empty context. The joint theorem `ZF.end_to_end` also rules out internally finite refutations at every internal natural depth. [Endpoint](checks/Endpoint.lean) proves the implication for the concrete [NF calculus](Direct/Calculus.lean). The certificate proves existence of a finite derivation. It does not print the full first-order derivation tree.
 
+## Proposition 8.7
+
+[![Proposition 8.7](https://github.com/zaljohar/TTT/actions/workflows/prop87.yml/badge.svg?branch=zfc)](https://github.com/zaljohar/TTT/actions/workflows/prop87.yml?query=branch%3Azfc)
+
+The [supplement](Prop87.lean) proves the exact cardinality $\beth_{\omega\cdot 2}$ of each type in the concrete construction before Transfer. See [the set-coded calculation](Prop87/Results.lean), [the Direct realization](Prop87/Direct.lean) and [the eleven target statements](Prop87/Verify.lean). This external cardinal calculation is separate from the internal ZFC derivation. The four-block bound on the construction data remains unchanged.
+
+After fetching the cache below, run `bash Prop87/verify.sh` from this directory. The [workflow](../.github/workflows/prop87.yml) also checks the overlap with Direct. Its **TTT-Prop87-verification-report** artifact includes the regenerated proof, challenge exports, [seven semantic tests](Prop87/Semantic.lean), [dependency scan](Prop87/Audit.lean), logs and individual replay diagnostics. The five locks below apply with eleven separately specified targets. The [source controls](Prop87/Negative.sh) test ten invalid inferences. Other controls inject an unused axiom, change the target, present an admitted proof, forbid choice and replace the proof of `ZF.TypeCardinal.proposition_8_7` by the natural number zero. All six checkers must accept the original and reject the damaged export with the expected diagnostics. The same local sandbox option described below applies here.
+
 ## Reproduce
 
 Use x86-64 Linux, the pinned Lean 4.36.0 distribution, Git, Python 3.10+, Bash, GNU coreutils and bubblewrap. Run from the repository root on the zfc branch.

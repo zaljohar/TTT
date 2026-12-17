@@ -1,0 +1,93 @@
+import ZF.BethRealization
+import ZF.ReadBound
+import Direct.Assembly
+import Direct.Rays
+import Mathlib.SetTheory.Cardinal.Aleph
+
+/- Standalone specification for the comparator. No Prop87 module is imported.
+Only this test fixture has admitted proofs. The statement-only export is
+also used as an invalid solution to check rejection of sorryAx. -/
+
+noncomputable section
+open Cardinal Ordinal
+namespace ZF.TypeCardinal
+open BethCalibration BethCardinal Stage ZFSet
+
+-- Fix the intended coded objects independently of the proof modules.
+abbrev N : ZFSet.{0} := (ω : Ordinal.{0}).toZFSet
+def basic : ZFSet.{0} := ZFSet.prod {∅} (ZFSet.prod N N)
+def extra (n : ℕ) : ZFSet.{0} :=
+  ZFSet.prod {ZFSet.pair ∅ ∅} (ZFSet.prod {num (n + 2)} (stage N (n + 2)))
+def palette : ZFSet.{0} := basic ∪ (⋃ n : ℕ, extra n)
+def points (t : ℕ) (D : ZFSet.{0}) : ZFSet.{0} :=
+  ZFSet.prod {num t} (ZFSet.prod palette (ZFSet.prod D D.powerset))
+def address : ℕ → ZFSet.{0}
+  | 0 => N
+  | t + 1 => address t ∪ points t (address t)
+def slice (t : ℕ) := points t (address t)
+def carrier : ZFSet.{0} := ⋃ t : ℕ, slice t
+
+theorem proposition_8_7 :
+    palette.card = beth ω ∧
+    (∀ t : ℕ, (slice t).card = beth (ω + t)) ∧
+    carrier.card = beth (ω * 2) := by sorry
+
+theorem comparison :
+    carrier.card < beth (ω * 4) ∧ beth (ω * 4 : Ordinal.{0}) < beth (ω_ 1) := by sorry
+
+variable {M : Type} {s : Str M} {e : M → ZFSet.{0}}
+variable {A B C F S W E L H b f : M}
+
+theorem reads_built (r : Realizes s e) (b : Ray.Built s A B C F S W E) :
+    e C = palette ∧ (∀ t : ℕ, ∀ i X, e i = num t → (Graph s S i X ↔ e X = slice t)) ∧
+    e W = carrier := by sorry
+
+theorem graph_cardinalities (r : Realizes s e) (g : Ray.Built s A B C F S W E) :
+    (e C).card = beth ω ∧
+    (∀ t : ℕ, ∃ i X, e i = num t ∧ Graph s S i X ∧ (e X).card = beth (ω + t)) ∧
+    (∀ t : ℕ, ∀ i X, e i = num t → Graph s S i X → (e X).card = beth (ω + t)) ∧
+    (e W).card = beth (ω * 2) := by sorry
+
+theorem concrete_graph :
+    ∃ A B C F S W E, Ray.Built Concrete.structureOn A B C F S W E ∧
+      (Concrete.val C).card = beth ω ∧
+      (∀ t : ℕ, ∃ i X, Concrete.val i = num t ∧ Graph Concrete.structureOn S i X ∧
+        (Concrete.val X).card = beth (ω + t)) ∧
+      (Concrete.val W).card = beth (ω * 2) := by sorry
+
+theorem assembly_card (r : Realizes s e) (sm : Beth.SmallAssembly s L A H b f W E) :
+    Code.EveryChain s H b W E ∧ (e W).card = beth (ω * 2) := by sorry
+
+theorem read_construction (r : Realizes s e) {v : Nat → M}
+    (ev : Beth.Construction.eval s v) :
+    ∃ A B C D L H b f W E Q, Beth.Four s A B C D L ∧
+      Beth.SmallAssembly s L A H b f W E ∧ Code.EveryChain s H b W E ∧
+      (e W).card = beth (ω * 2) ∧ (e L).card = beth (ω * 4) ∧
+      (∀ x, s.mem x L → e x ∈ Hbelow (beth (ω * 4))) ∧
+      Beth.BoundedModel s L H b Q ∧ Beth.SmallDatabase s L H := by sorry
+
+end ZF.TypeCardinal
+
+namespace Direct.Realization
+
+theorem proposition_8_7 :
+    #Palette = beth ω ∧
+    (∀ t : ℕ, #{v : W // v.time = t} = beth (ω + t)) ∧
+    #W = beth (ω * 2) := by sorry
+
+end Direct.Realization
+
+namespace Direct
+
+theorem ttt_exact_cardinality :
+    TTT realRays.membership ∧ #(realRays.W) = beth (ω * 2) := by sorry
+
+theorem rank_exact_cardinality (I : Profile.Omit) (hI : Profile.Good I) (n : ℕ) :
+    #(realRays.Rank I n) = beth (ω * 2) := by sorry
+
+end Direct
+
+theorem ZF.TypeCardinal.agreement :
+    #Direct.Realization.Palette = ZF.TypeCardinal.palette.card ∧
+    (∀ t : ℕ, #{v : Direct.Realization.W // v.time = t} = (ZF.TypeCardinal.slice t).card) ∧
+    #(Direct.realRays.W) = ZF.TypeCardinal.carrier.card := by sorry

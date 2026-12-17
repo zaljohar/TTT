@@ -1,0 +1,11 @@
+ZF.TypeCardinal.proposition_8_7
+ZF.TypeCardinal.comparison
+ZF.TypeCardinal.reads_built
+ZF.TypeCardinal.graph_cardinalities
+ZF.TypeCardinal.concrete_graph
+ZF.TypeCardinal.assembly_card
+ZF.TypeCardinal.read_construction
+Direct.Realization.proposition_8_7
+Direct.ttt_exact_cardinality
+Direct.rank_exact_cardinality
+ZF.TypeCardinal.agreement

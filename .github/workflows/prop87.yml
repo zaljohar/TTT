@@ -1,0 +1,81 @@
+name: Proposition 8.7 proof and audit
+on:
+  push:
+    branches: [zfc]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    defaults:
+      run:
+        shell: bash
+        working-directory: zfc
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the archive and its overlap with Direct
+        id: inputs
+        run: |
+          set -euo pipefail
+          mkdir -p verification-report
+          sha256sum --quiet -c SOURCE.sha256
+          sha256sum --quiet -c AUDIT.sha256
+          sha256sum --quiet -c PROP87.sha256
+          diff -qr Direct ../Direct
+          for f in Direct.lean lean-toolchain lake-manifest.json; do cmp "$f" "../$f"; done
+          echo 'All 44 Direct modules and both pinned dependency files agree.'
+      - name: Install Lean and the process sandbox
+        id: install
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y bubblewrap
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Load the pinned toolchain and Mathlib cache
+        id: cache
+        run: |
+          set -euo pipefail
+          lean --version
+          echo "$(lean --print-prefix)/bin" >> "$GITHUB_PATH"
+          lake exe cache get $(awk '$1=="import" && $2 ~ /^Mathlib\./ {print $2}' Direct/*.lean ZF/*.lean Prop87/*.lean | sort -u) 2>&1 | tee verification-report/cache.log
+      - name: Verify Proposition 8.7, five locks, seven audits and adversarial controls
+        id: checks
+        run: |
+          set -euo pipefail
+          bash Prop87/verify.sh 2>&1 | tee verification-report/console.log
+          test -s recheck.87.*/success.txt
+      - name: Write Proposition 8.7 verification report
+        if: always()
+        env:
+          INPUTS: ${{ steps.inputs.outcome }}
+          INSTALL: ${{ steps.install.outcome }}
+          CACHE: ${{ steps.cache.outcome }}
+          CHECKS: ${{ steps.checks.outcome }}
+        run: |
+          mkdir -p verification-report
+          python3 Prop87/report.py > verification-report/REPORT.md
+          cat verification-report/REPORT.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload Proposition 8.7 report, exports and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: TTT-Prop87-verification-report
+          if-no-files-found: error
+          retention-days: 90
+          path: |
+            zfc/verification-report/
+            zfc/recheck.87.*/*.log
+            zfc/recheck.87.*/*.txt
+            zfc/recheck.87.*/proof.ndjson
+            zfc/recheck.87.*/controls/
+            zfc/recheck.87.*/comparator/*.log
+            zfc/recheck.87.*/comparator/*.ndjson
+            zfc/Prop87/
+            zfc/Prop87.lean
+            zfc/*.sha256
+            zfc/README.md
