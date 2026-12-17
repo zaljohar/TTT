@@ -47,6 +47,9 @@ set_paths() {
 }
 lean --version | grep 'version 4.36.0,'
 lake --version
+# Elan does not provide a leanexport shim; use the pinned Lean toolchain.
+export PATH="$(lean --print-prefix)/bin:$PATH"
+command -v leanexport >/dev/null
 mkdir -p work/altered
 set_paths "$SPEC"
 leanexport Direct -- "${decls[@]}" > work/spec.ndjson
