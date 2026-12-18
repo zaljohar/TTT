@@ -1,0 +1,28 @@
+digraph proof {
+graph [bgcolor="#f7faf9", margin=0, pad=.32, ranksep=.32, nodesep=.24, labelloc=t, fontname="DejaVu Sans", fontsize=16, fontcolor="#163c39", label="A countable tangled model and the consistency of NF\n "]
+node [shape=box, style="rounded,filled", penwidth=1.15, color="#9abaaf", fillcolor="#ffffff", fontname="DejaVu Sans", fontsize=12, fontcolor="#144d42", margin=".17,.11"]
+edge [arrowsize=.64, color="#5f8584", fontcolor="#496d6e", fontsize=9, fontname="DejaVu Sans"]
+n0 [label="TTT and Con(NF)" tooltip="Direct.end_to_end" fillcolor="#123f39" color="#123f39" fontcolor="#ffffff" fontsize=14 URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct.lean#L17" target="_blank"]
+n1 [label="One countable carrier" tooltip="Direct.nat_models" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Naturals.lean#L64" target="_blank"]
+n2 [label="Finite selections" tooltip="Direct.TTT.restrict" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Finite.lean#L70" target="_blank"]
+n3 [label="Soundness of deduction" tooltip="Direct.DB.Derives.sound" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Calculus.lean#L135" target="_blank"]
+n4 [label="Ramsey and type shift" tooltip="Direct.shift_model" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/RamseyRoute.lean#L20" target="_blank"]
+n5 [label="Erase the types" tooltip="Direct.erase_types" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Hull.lean#L77" target="_blank"]
+n6 [label="Tangled type theory" tooltip="Direct.Rays.tangled" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Assembly.lean#L104" target="_blank"]
+n7 [label="Coloured ray graph" tooltip="Direct.Realization.graph" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Rays.lean#L63" target="_blank"]
+n8 [label="Restore missing tiers" tooltip="Direct.Atlas.windows" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Restoration.lean#L117" target="_blank"]
+n9 [label="Match supported ranks" tooltip="Direct.Rays.matchRanks" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Matching.lean#L135" target="_blank"]
+n10 [label="Iterate set images" tooltip="Direct.Intertwines.lifts" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Lifts.lean#L49" target="_blank"]
+n11 [label="Exact stabilizers" tooltip="Direct.Coding.exact_stabilizer" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Coding.lean#L454" target="_blank"]
+n0 -> n1
+n0 -> n2
+n0 -> n3 [label=" 2 steps" style=dashed]
+n1 -> n4
+n1 -> n5
+n1 -> n6
+n1 -> n7 [label=" 2 steps" style=dashed]
+n6 -> n8
+n6 -> n9 [label=" 2 steps" style=dashed]
+n8 -> n10 [label=" 5 steps" style=dashed]
+n9 -> n11 [label=" 2 steps" style=dashed]
+}

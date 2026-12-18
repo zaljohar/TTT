@@ -1,0 +1,1116 @@
+{
+  "repo": "zaljohar/TTT",
+  "sha": "0fa7a2ef69ebe38282af579005bb9f58635ff51b",
+  "zfc": "093ea2c23c3564eef10f3ba5536e7b3da77e7e22",
+  "total": 24587,
+  "project": 5251,
+  "theorems": 3171,
+  "edges": 397172,
+  "export": {
+    "status": "pass",
+    "sha256": "ddf8311ebdc00ab7a9ba72ad91c1320730d714d7e10732ae87dcfda997ba8a82",
+    "expressions": 3026731,
+    "exportedDeclarations": 25203,
+    "projectDeclarations": 5251,
+    "modules": 287,
+    "components": {
+      "Direct": {
+        "modules": 44,
+        "distinct": 1481,
+        "occurrences": 1498
+      },
+      "ZF": {
+        "modules": 235,
+        "distinct": 3660,
+        "occurrences": 3707
+      },
+      "Prop87": {
+        "modules": 8,
+        "distinct": 111,
+        "occurrences": 119
+      }
+    },
+    "excluded": 68,
+    "projectTheorems": 3171,
+    "theoremTypeEdges": 27831,
+    "theoremProofEdges": 89014,
+    "checkedEdges": {
+      "typeDeps": 159491,
+      "valueDeps": 362745,
+      "extraDeps": 4638
+    },
+    "reachableDeclarations": 24587,
+    "exportOnlyDeclarations": 616,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "verifiedAxiomSets": 5251
+  },
+  "statuses": {
+    "definition": 10859,
+    "verified": 13725,
+    "standard": 3
+  },
+  "components": {
+    "Direct": 1481,
+    "Prop87": 111,
+    "ZF": 3659
+  },
+  "targets": [
+    "Direct.end_to_end",
+    "Direct.nf_consistent",
+    "ZF.zfc_proves_con_nf",
+    "ZF.Code.Route.zfc_con_nf",
+    "ZF.end_to_end",
+    "ZF.TypeCardinal.agreement",
+    "Direct.ttt_exact_cardinality",
+    "Direct.nat_models",
+    "Direct.TTT.restrict",
+    "Direct.DB.Derives.sound",
+    "Direct.shift_model",
+    "Direct.erase_types",
+    "Direct.Rays.tangled",
+    "Direct.Atlas.windows",
+    "Direct.Intertwines.lifts",
+    "Direct.Rays.matchRanks",
+    "Direct.Realization.graph",
+    "Direct.nf_exists",
+    "Direct.ttt_exists",
+    "Direct.nf_of_ttt",
+    "ZF.Ray.upward",
+    "ZF.Estimate.both",
+    "ZF.Restore.realize",
+    "ZF.Code.pure_soundness",
+    "ZF.Code.Route.pure_assembly",
+    "ZF.Code.Route.pure_assembly_to_tangled",
+    "ZF.Code.Route.pure_transfer",
+    "ZF.Code.Route.zfc_all_bounds",
+    "ZF.Beth.pure_construction",
+    "ZF.Beth.pure_bounded_model",
+    "ZF.TypeCardinal.proposition_8_7",
+    "Direct.Realization.proposition_8_7",
+    "ZF.TypeCardinal.palette_card",
+    "ZF.TypeCardinal.slice_card",
+    "ZF.TypeCardinal.carrier_card",
+    "Direct.Realization.card_palette",
+    "Direct.Realization.card_slice",
+    "Direct.Realization.card_vertices",
+    "Direct.rank_exact_cardinality",
+    "ZF.TypeCardinal.read_construction",
+    "ZF.TypeCardinal.comparison",
+    "ZF.Beth.pure_nf_model",
+    "ZF.Beth.zfc_con_nf",
+    "Direct.realRays",
+    "ZF.Orbit.lift",
+    "Direct.Coding.exact_stabilizer",
+    "ZF.Beth.zfc_no_nf_refutation"
+  ],
+  "proofLabels": {
+    "Direct.end_to_end": "TTT and Con(NF)",
+    "Direct.nat_models": "One countable carrier",
+    "Direct.TTT.restrict": "Finite selections",
+    "Direct.DB.Derives.sound": "Soundness of deduction",
+    "Direct.shift_model": "Ramsey and type shift",
+    "Direct.erase_types": "Erase the types",
+    "Direct.Rays.tangled": "Tangled type theory",
+    "Direct.Atlas.windows": "Restore missing tiers",
+    "Direct.Intertwines.lifts": "Iterate set images",
+    "Direct.Rays.matchRanks": "Match supported ranks",
+    "Direct.Realization.graph": "Coloured ray graph",
+    "Direct.nf_consistent": "Con(NF) by quotient",
+    "Direct.nf_exists": "An infinite NF model",
+    "Direct.ttt_exists": "An infinite TTT model",
+    "Direct.nf_of_ttt": "Cylinder quotient",
+    "ZF.Ray.upward": "Coloured graph",
+    "ZF.Estimate.both": "Rank and gap estimates",
+    "ZF.Restore.realize": "Simultaneous membership",
+    "ZF.Code.pure_soundness": "Internal NF soundness",
+    "ZF.Code.Route.pure_assembly": "Assembly",
+    "ZF.Code.Route.pure_assembly_to_tangled": "From Assembly to TTT",
+    "ZF.Code.Route.pure_transfer": "Transfer",
+    "ZF.Code.Route.zfc_con_nf": "Consistency by transfer",
+    "ZF.Code.Route.zfc_all_bounds": "Every internal depth",
+    "ZF.Beth.pure_construction": "Four power-set blocks",
+    "ZF.Beth.pure_bounded_model": "Bounded NF model",
+    "ZF.zfc_proves_con_nf": "ZFC proves Con(NF)",
+    "ZF.end_to_end": "Joint certificate",
+    "ZF.TypeCardinal.proposition_8_7": "Set-coded carrier",
+    "Direct.Realization.proposition_8_7": "Direct carrier",
+    "ZF.TypeCardinal.agreement": "Agreement of cardinalities",
+    "ZF.TypeCardinal.palette_card": "Palette size",
+    "ZF.TypeCardinal.slice_card": "Slice sizes",
+    "ZF.TypeCardinal.carrier_card": "Size of the union",
+    "Direct.Realization.card_palette": "Palette of the graph",
+    "Direct.Realization.card_slice": "Time fibres",
+    "Direct.Realization.card_vertices": "All typed vertices",
+    "Direct.ttt_exact_cardinality": "TTT with exact size",
+    "Direct.rank_exact_cardinality": "All supported ranks",
+    "ZF.TypeCardinal.read_construction": "Read the witness",
+    "ZF.TypeCardinal.comparison": "Strict bounds",
+    "ZF.Beth.pure_nf_model": "Internal NF model",
+    "ZF.Beth.zfc_con_nf": "Apply soundness",
+    "Direct.realRays": "Concrete rays",
+    "ZF.Orbit.lift": "Transport set images",
+    "Direct.Coding.exact_stabilizer": "Exact stabilizers",
+    "ZF.Beth.zfc_no_nf_refutation": "No NF refutation"
+  },
+  "notes": {
+    "Direct.end_to_end": "One family on the natural numbers realizes TTT, all finite restrictions and a type shift yielding an NF model and consistency.",
+    "Direct.nat_models": "Transport the shifted model to the natural numbers and verify NF in both the named and de Bruijn presentations.",
+    "Direct.TTT.restrict": "Restrict the same relations to any increasing finite selection of tiers at each formula bound.",
+    "Direct.DB.Derives.sound": "Induction on NF deductions shows that every conclusion holds in each model satisfying its premises.",
+    "Direct.shift_model": "Ramsey ambiguity, a saturated ultrapower and a back-and-forth argument yield a countable TTT model with a shift.",
+    "Direct.erase_types": "Use the shift to read typed membership as an untyped NF relation and transfer stratified comprehension.",
+    "Direct.Rays.tangled": "For any ray system satisfying the graph and size hypotheses, the fixed membership links satisfy TTT.",
+    "Direct.Atlas.windows": "Restoring gaps realizes each finite segment of an increasing selection with one coordinate map at every shared tier.",
+    "Direct.Intertwines.lifts": "An equivariant bijection extends through successive supported powers while preserving membership between adjacent ranks.",
+    "Direct.Rays.matchRanks": "Matching orbit multiplicities for each stabilizer gives an equivariant bijection across a skipped interval starting above zero.",
+    "Direct.Realization.graph": "Verify the extension and symmetry laws for the concrete graph used to instantiate the abstract ray construction.",
+    "Direct.nf_consistent": "The separate quotient route rules out a derivation of falsity from the empty context by model soundness.",
+    "Direct.nf_exists": "Apply the cylinder reduction to the concrete TTT model and verify the de Bruijn formulation of NF.",
+    "Direct.ttt_exists": "Instantiate the ray construction on the concrete graph to obtain a single infinite model of TTT.",
+    "Direct.nf_of_ttt": "From a nonempty TTT structure, take an ultrafilter quotient of functions depending on finitely many stream coordinates to obtain NF.",
+    "ZF.Ray.upward": "Build a homogeneous graph with an upward shift and a full carrier in each colour class.",
+    "ZF.Estimate.both": "Bound the supported ranks and match stabilizer multiplicities across gaps between selected types.",
+    "ZF.Restore.realize": "Choose one family of membership relations that realizes every internally finite selection of types.",
+    "ZF.Code.pure_soundness": "Prove in ZFC that the existence of an internal NF model implies the formal consistency sentence.",
+    "ZF.Code.Route.pure_assembly": "Derive the sentence asserting that the graph and tower data admit compatible membership links.",
+    "ZF.Code.Route.pure_assembly_to_tangled": "Use the graph laws and Assembly to obtain a tangled type model within ZFC.",
+    "ZF.Code.Route.pure_transfer": "Derive a simultaneous type shift from a tangled model using the quotient of local functions on streams.",
+    "ZF.Code.Route.zfc_con_nf": "Discharge Assembly and Transfer to derive the NF consistency sentence in first-order ZFC.",
+    "ZF.Code.Route.zfc_all_bounds": "Rule out NF refutations uniformly at all natural depths internal to the ambient model.",
+    "ZF.Beth.pure_construction": "Bound the graph, towers, transfer data, NF model and least proof database in the fourth block.",
+    "ZF.Beth.pure_bounded_model": "Extract an internal NF model with a hereditary size bound on its coded data.",
+    "ZF.zfc_proves_con_nf": "Apply internal soundness to the bounded model to derive the closed NF consistency sentence.",
+    "ZF.end_to_end": "Combine Assembly, Transfer, the bounded construction and model, consistency, absence of refutations and all depth bounds.",
+    "ZF.TypeCardinal.proposition_8_7": "Compute the exact cardinalities of the palette, each time slice and the whole carrier in ordinary sets.",
+    "Direct.Realization.proposition_8_7": "Compute the same three cardinalities for the concrete types of the Direct construction.",
+    "ZF.TypeCardinal.agreement": "The two implementations agree on the palette, corresponding slices and the common carrier of size ℶ(ω·2) before Transfer.",
+    "ZF.TypeCardinal.palette_card": "The countable union of the extra colour families has cardinality ℶω.",
+    "ZF.TypeCardinal.slice_card": "For time t the slice has cardinality ℶ(ω + t).",
+    "ZF.TypeCardinal.carrier_card": "The supremum of the slice sizes is ℶ(ω · 2).",
+    "Direct.Realization.card_palette": "Count the colours of the concrete graph.",
+    "Direct.Realization.card_slice": "Compute each fibre of the time map by counting addresses and their subsets.",
+    "Direct.Realization.card_vertices": "Count every vertex by summing the sizes of the time fibres.",
+    "Direct.ttt_exact_cardinality": "The concrete membership family satisfies TTT on a domain of cardinality ℶ(ω · 2).",
+    "Direct.rank_exact_cardinality": "Every admissible supported rank has the same cardinality as the common carrier.",
+    "ZF.TypeCardinal.read_construction": "Under the interpretation hypotheses, recover the two-block size and the four-block bound for the same construction.",
+    "ZF.TypeCardinal.comparison": "Compare the exact carrier size with the four-block bound and ℶ at the first uncountable ordinal.",
+    "ZF.Beth.pure_nf_model": "Obtain an internal model of NF from the bounded witness.",
+    "ZF.Beth.zfc_con_nf": "Combine the internal model with the theorem of internal soundness.",
+    "Direct.realRays": "Combine the concrete graph with its size and symmetry properties.",
+    "ZF.Orbit.lift": "Lift an equivariant bijection one rank by direct image on supported subsets.",
+    "Direct.Coding.exact_stabilizer": "Code finite supports so that the resulting subset has the specified stabilizer.",
+    "ZF.Beth.zfc_no_nf_refutation": "Derive the sentence ruling out a formal refutation."
+  },
+  "routes": {
+    "direct": {
+      "title": "Direct proof",
+      "conclusionLabel": "TTT and Con(NF)",
+      "statement": "A countable tangled model and the consistency of NF",
+      "root": "Direct.end_to_end",
+      "reachable": 12172,
+      "reachableTheorems": 7553,
+      "reachableProject": 930,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "foundations": [
+        [
+          "Direct.DB.Model.consistent",
+          "Classical.choice"
+        ],
+        [
+          "Direct.TTT.restrict",
+          "propext"
+        ],
+        [
+          "Direct.end_to_end",
+          "Direct.DB.Model.consistent"
+        ],
+        [
+          "Direct.end_to_end",
+          "Direct.TTT.restrict"
+        ],
+        [
+          "Direct.end_to_end",
+          "Direct.nat_models"
+        ],
+        [
+          "Direct.erase_types",
+          "funext"
+        ],
+        [
+          "Direct.nat_models",
+          "Direct.erase_types"
+        ],
+        [
+          "funext",
+          "Quot.sound"
+        ]
+      ],
+      "milestones": [
+        "Direct.nat_models",
+        "Direct.TTT.restrict",
+        "Direct.DB.Derives.sound",
+        "Direct.shift_model",
+        "Direct.erase_types",
+        "Direct.Rays.tangled",
+        "Direct.Atlas.windows",
+        "Direct.Intertwines.lifts",
+        "Direct.Rays.matchRanks",
+        "Direct.Realization.graph",
+        "Direct.Coding.exact_stabilizer"
+      ],
+      "overview": [
+        [
+          "Direct.end_to_end",
+          "Direct.nat_models"
+        ],
+        [
+          "Direct.end_to_end",
+          "Direct.TTT.restrict"
+        ],
+        [
+          "Direct.end_to_end",
+          "Direct.DB.Derives.sound"
+        ],
+        [
+          "Direct.nat_models",
+          "Direct.shift_model"
+        ],
+        [
+          "Direct.nat_models",
+          "Direct.erase_types"
+        ],
+        [
+          "Direct.nat_models",
+          "Direct.Rays.tangled"
+        ],
+        [
+          "Direct.nat_models",
+          "Direct.Realization.graph"
+        ],
+        [
+          "Direct.Rays.tangled",
+          "Direct.Atlas.windows"
+        ],
+        [
+          "Direct.Rays.tangled",
+          "Direct.Rays.matchRanks"
+        ],
+        [
+          "Direct.Atlas.windows",
+          "Direct.Intertwines.lifts"
+        ],
+        [
+          "Direct.Rays.matchRanks",
+          "Direct.Coding.exact_stabilizer"
+        ]
+      ],
+      "lengths": {
+        "Direct.end_to_end": {
+          "Direct.nat_models": 1,
+          "Direct.TTT.restrict": 1,
+          "Direct.DB.Derives.sound": 2
+        },
+        "Direct.nat_models": {
+          "Direct.shift_model": 1,
+          "Direct.erase_types": 1,
+          "Direct.Rays.tangled": 1,
+          "Direct.Realization.graph": 2
+        },
+        "Direct.Rays.tangled": {
+          "Direct.Atlas.windows": 1,
+          "Direct.Rays.matchRanks": 2
+        },
+        "Direct.Atlas.windows": {
+          "Direct.Intertwines.lifts": 5
+        },
+        "Direct.Rays.matchRanks": {
+          "Direct.Coding.exact_stabilizer": 2
+        }
+      }
+    },
+    "quotient": {
+      "title": "Direct · quotient",
+      "conclusionLabel": "Con(NF)",
+      "statement": "From TTT to NF by a quotient of local functions",
+      "root": "Direct.nf_consistent",
+      "reachable": 11707,
+      "reachableTheorems": 7244,
+      "reachableProject": 847,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "foundations": [
+        [
+          "Direct.DB.Derives.sound",
+          "Direct.DB.Formula.holds_compAxiom"
+        ],
+        [
+          "Direct.DB.Formula.holds_compAxiom",
+          "funext"
+        ],
+        [
+          "Direct.DB.Model.consistent",
+          "Classical.choice"
+        ],
+        [
+          "Direct.DB.Model.consistent",
+          "Direct.DB.Derives.sound"
+        ],
+        [
+          "Direct.nf_consistent",
+          "Direct.DB.Model.consistent"
+        ],
+        [
+          "Direct.nf_consistent",
+          "Infinite.instNontrivial"
+        ],
+        [
+          "Infinite.instNontrivial",
+          "_private.Mathlib.Data.Fintype.EquivFin.0.Infinite.instNontrivial._simp_5"
+        ],
+        [
+          "_private.Mathlib.Data.Fintype.EquivFin.0.Infinite.instNontrivial._simp_5",
+          "propext"
+        ],
+        [
+          "funext",
+          "Quot.sound"
+        ]
+      ],
+      "milestones": [
+        "Direct.nf_exists",
+        "Direct.ttt_exists",
+        "Direct.nf_of_ttt",
+        "Direct.DB.Derives.sound",
+        "Direct.Rays.tangled",
+        "Direct.Atlas.windows",
+        "Direct.Intertwines.lifts",
+        "Direct.Rays.matchRanks",
+        "Direct.Realization.graph"
+      ],
+      "overview": [
+        [
+          "Direct.nf_consistent",
+          "Direct.nf_exists"
+        ],
+        [
+          "Direct.nf_consistent",
+          "Direct.DB.Derives.sound"
+        ],
+        [
+          "Direct.nf_exists",
+          "Direct.ttt_exists"
+        ],
+        [
+          "Direct.nf_exists",
+          "Direct.nf_of_ttt"
+        ],
+        [
+          "Direct.ttt_exists",
+          "Direct.Rays.tangled"
+        ],
+        [
+          "Direct.ttt_exists",
+          "Direct.Realization.graph"
+        ],
+        [
+          "Direct.Rays.tangled",
+          "Direct.Atlas.windows"
+        ],
+        [
+          "Direct.Rays.tangled",
+          "Direct.Rays.matchRanks"
+        ],
+        [
+          "Direct.Atlas.windows",
+          "Direct.Intertwines.lifts"
+        ]
+      ],
+      "lengths": {
+        "Direct.nf_consistent": {
+          "Direct.nf_exists": 1,
+          "Direct.DB.Derives.sound": 2
+        },
+        "Direct.nf_exists": {
+          "Direct.ttt_exists": 1,
+          "Direct.nf_of_ttt": 1
+        },
+        "Direct.ttt_exists": {
+          "Direct.Rays.tangled": 1,
+          "Direct.Realization.graph": 2
+        },
+        "Direct.Rays.tangled": {
+          "Direct.Atlas.windows": 1,
+          "Direct.Rays.matchRanks": 2
+        },
+        "Direct.Atlas.windows": {
+          "Direct.Intertwines.lifts": 5
+        }
+      }
+    },
+    "zfc": {
+      "title": "ZFC · bounded proof",
+      "conclusionLabel": "ZFC ⊢ Con(NF)",
+      "statement": "ZFC proves the consistency of NF via a bounded model",
+      "root": "ZF.zfc_proves_con_nf",
+      "reachable": 6130,
+      "reachableTheorems": 3402,
+      "reachableProject": 2261,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "foundations": [
+        [
+          "Classical.byContradiction",
+          "Classical.propDecidable"
+        ],
+        [
+          "Classical.propDecidable",
+          "Classical.choice"
+        ],
+        [
+          "ZF.Beth.pure_bounded_consistency",
+          "ZF.Beth.pure_bounded_internal"
+        ],
+        [
+          "ZF.Beth.pure_bounded_internal",
+          "ZF.pure_iff"
+        ],
+        [
+          "ZF.Beth.zfc_con_nf",
+          "ZF.Beth.pure_bounded_consistency"
+        ],
+        [
+          "ZF.Beth.zfc_con_nf",
+          "ZF.Code.detach"
+        ],
+        [
+          "ZF.Code.detach",
+          "ZF.complete"
+        ],
+        [
+          "ZF.Henkin.Reading.truth",
+          "propext"
+        ],
+        [
+          "ZF.PureModels.expand",
+          "funext"
+        ],
+        [
+          "ZF.complete",
+          "Classical.byContradiction"
+        ],
+        [
+          "ZF.complete",
+          "ZF.Henkin.Reading.truth"
+        ],
+        [
+          "ZF.pure_iff",
+          "ZF.PureModels.expand"
+        ],
+        [
+          "ZF.zfc_proves_con_nf",
+          "ZF.Beth.zfc_con_nf"
+        ],
+        [
+          "funext",
+          "Quot.sound"
+        ]
+      ],
+      "milestones": [
+        "ZF.Beth.zfc_con_nf",
+        "ZF.Beth.pure_bounded_model",
+        "ZF.Beth.pure_construction",
+        "ZF.Code.pure_soundness",
+        "ZF.Ray.upward",
+        "ZF.Estimate.both",
+        "ZF.Restore.realize",
+        "ZF.Orbit.lift"
+      ],
+      "overview": [
+        [
+          "ZF.zfc_proves_con_nf",
+          "ZF.Beth.zfc_con_nf"
+        ],
+        [
+          "ZF.Beth.zfc_con_nf",
+          "ZF.Beth.pure_bounded_model"
+        ],
+        [
+          "ZF.Beth.zfc_con_nf",
+          "ZF.Code.pure_soundness"
+        ],
+        [
+          "ZF.Beth.pure_bounded_model",
+          "ZF.Beth.pure_construction"
+        ],
+        [
+          "ZF.Beth.pure_construction",
+          "ZF.Ray.upward"
+        ],
+        [
+          "ZF.Beth.pure_construction",
+          "ZF.Estimate.both"
+        ],
+        [
+          "ZF.Beth.pure_construction",
+          "ZF.Restore.realize"
+        ],
+        [
+          "ZF.Restore.realize",
+          "ZF.Orbit.lift"
+        ]
+      ],
+      "lengths": {
+        "ZF.zfc_proves_con_nf": {
+          "ZF.Beth.zfc_con_nf": 1
+        },
+        "ZF.Beth.zfc_con_nf": {
+          "ZF.Beth.pure_bounded_model": 1,
+          "ZF.Code.pure_soundness": 2
+        },
+        "ZF.Beth.pure_bounded_model": {
+          "ZF.Beth.pure_construction": 1
+        },
+        "ZF.Beth.pure_construction": {
+          "ZF.Ray.upward": 3,
+          "ZF.Estimate.both": 3,
+          "ZF.Restore.realize": 4
+        },
+        "ZF.Restore.realize": {
+          "ZF.Orbit.lift": 3
+        }
+      }
+    },
+    "assembly": {
+      "title": "ZFC · Assembly and Transfer",
+      "conclusionLabel": "ZFC ⊢ Con(NF)",
+      "statement": "ZFC proves the consistency of NF via Assembly and Transfer",
+      "root": "ZF.Code.Route.zfc_con_nf",
+      "reachable": 6055,
+      "reachableTheorems": 3328,
+      "reachableProject": 2190,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "foundations": [
+        [
+          "Classical.byContradiction",
+          "Classical.propDecidable"
+        ],
+        [
+          "Classical.propDecidable",
+          "Classical.choice"
+        ],
+        [
+          "ZF.Code.Route.finish",
+          "ZF.Code.Route.pure_transfer"
+        ],
+        [
+          "ZF.Code.Route.pure_transfer",
+          "ZF.complete"
+        ],
+        [
+          "ZF.Code.Route.pure_transfer",
+          "ZF.pure_iff"
+        ],
+        [
+          "ZF.Code.Route.zfc_con_nf",
+          "ZF.Code.Route.finish"
+        ],
+        [
+          "ZF.Henkin.Reading.truth",
+          "propext"
+        ],
+        [
+          "ZF.PureModels.expand",
+          "funext"
+        ],
+        [
+          "ZF.complete",
+          "Classical.byContradiction"
+        ],
+        [
+          "ZF.complete",
+          "ZF.Henkin.Reading.truth"
+        ],
+        [
+          "ZF.pure_iff",
+          "ZF.PureModels.expand"
+        ],
+        [
+          "funext",
+          "Quot.sound"
+        ]
+      ],
+      "milestones": [
+        "ZF.Code.Route.pure_assembly",
+        "ZF.Code.Route.pure_assembly_to_tangled",
+        "ZF.Code.Route.pure_transfer",
+        "ZF.Code.pure_soundness",
+        "ZF.Ray.upward",
+        "ZF.Estimate.both",
+        "ZF.Restore.realize",
+        "ZF.Orbit.lift"
+      ],
+      "overview": [
+        [
+          "ZF.Code.Route.zfc_con_nf",
+          "ZF.Code.Route.pure_assembly"
+        ],
+        [
+          "ZF.Code.Route.zfc_con_nf",
+          "ZF.Code.Route.pure_assembly_to_tangled"
+        ],
+        [
+          "ZF.Code.Route.zfc_con_nf",
+          "ZF.Code.Route.pure_transfer"
+        ],
+        [
+          "ZF.Code.Route.zfc_con_nf",
+          "ZF.Code.pure_soundness"
+        ],
+        [
+          "ZF.Code.Route.pure_assembly",
+          "ZF.Estimate.both"
+        ],
+        [
+          "ZF.Code.Route.pure_assembly",
+          "ZF.Restore.realize"
+        ],
+        [
+          "ZF.Code.Route.pure_assembly_to_tangled",
+          "ZF.Ray.upward"
+        ],
+        [
+          "ZF.Restore.realize",
+          "ZF.Orbit.lift"
+        ]
+      ],
+      "lengths": {
+        "ZF.Code.Route.zfc_con_nf": {
+          "ZF.Code.Route.pure_assembly": 1,
+          "ZF.Code.Route.pure_assembly_to_tangled": 4,
+          "ZF.Code.Route.pure_transfer": 2,
+          "ZF.Code.pure_soundness": 6
+        },
+        "ZF.Code.Route.pure_assembly": {
+          "ZF.Estimate.both": 3,
+          "ZF.Restore.realize": 3
+        },
+        "ZF.Code.Route.pure_assembly_to_tangled": {
+          "ZF.Ray.upward": 5
+        },
+        "ZF.Restore.realize": {
+          "ZF.Orbit.lift": 3
+        }
+      }
+    },
+    "joint": {
+      "title": "ZFC · joint theorem",
+      "conclusionLabel": "Joint ZFC theorem",
+      "statement": "The ZFC derivations and the internal depth bounds",
+      "root": "ZF.end_to_end",
+      "reachable": 6245,
+      "reachableTheorems": 3471,
+      "reachableProject": 2376,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "foundations": [
+        [
+          "Classical.byContradiction",
+          "Classical.propDecidable"
+        ],
+        [
+          "Classical.propDecidable",
+          "Classical.choice"
+        ],
+        [
+          "ZF.Beth.pure_construction",
+          "ZF.complete"
+        ],
+        [
+          "ZF.Beth.pure_construction",
+          "ZF.pure_iff"
+        ],
+        [
+          "ZF.Henkin.Reading.truth",
+          "propext"
+        ],
+        [
+          "ZF.PureModels.expand",
+          "funext"
+        ],
+        [
+          "ZF.complete",
+          "Classical.byContradiction"
+        ],
+        [
+          "ZF.complete",
+          "ZF.Henkin.Reading.truth"
+        ],
+        [
+          "ZF.end_to_end",
+          "ZF.Beth.pure_construction"
+        ],
+        [
+          "ZF.pure_iff",
+          "ZF.PureModels.expand"
+        ],
+        [
+          "funext",
+          "Quot.sound"
+        ]
+      ],
+      "milestones": [
+        "ZF.zfc_proves_con_nf",
+        "ZF.Code.Route.pure_assembly",
+        "ZF.Code.Route.pure_transfer",
+        "ZF.Code.Route.zfc_all_bounds",
+        "ZF.Beth.pure_construction",
+        "ZF.Beth.pure_bounded_model",
+        "ZF.Code.pure_soundness",
+        "ZF.Code.Route.pure_assembly_to_tangled",
+        "ZF.Restore.realize",
+        "ZF.Beth.zfc_no_nf_refutation"
+      ],
+      "overview": [
+        [
+          "ZF.end_to_end",
+          "ZF.zfc_proves_con_nf"
+        ],
+        [
+          "ZF.end_to_end",
+          "ZF.Code.Route.zfc_all_bounds"
+        ],
+        [
+          "ZF.end_to_end",
+          "ZF.Beth.zfc_no_nf_refutation"
+        ],
+        [
+          "ZF.zfc_proves_con_nf",
+          "ZF.Beth.pure_bounded_model"
+        ],
+        [
+          "ZF.zfc_proves_con_nf",
+          "ZF.Code.pure_soundness"
+        ],
+        [
+          "ZF.Code.Route.pure_assembly",
+          "ZF.Restore.realize"
+        ],
+        [
+          "ZF.Code.Route.zfc_all_bounds",
+          "ZF.Code.Route.pure_assembly"
+        ],
+        [
+          "ZF.Code.Route.zfc_all_bounds",
+          "ZF.Code.Route.pure_transfer"
+        ],
+        [
+          "ZF.Code.Route.zfc_all_bounds",
+          "ZF.Code.pure_soundness"
+        ],
+        [
+          "ZF.Code.Route.zfc_all_bounds",
+          "ZF.Code.Route.pure_assembly_to_tangled"
+        ],
+        [
+          "ZF.Beth.pure_construction",
+          "ZF.Restore.realize"
+        ],
+        [
+          "ZF.Beth.pure_bounded_model",
+          "ZF.Beth.pure_construction"
+        ],
+        [
+          "ZF.Beth.zfc_no_nf_refutation",
+          "ZF.Beth.pure_bounded_model"
+        ]
+      ],
+      "lengths": {
+        "ZF.end_to_end": {
+          "ZF.zfc_proves_con_nf": 1,
+          "ZF.Code.Route.zfc_all_bounds": 1,
+          "ZF.Beth.zfc_no_nf_refutation": 1
+        },
+        "ZF.zfc_proves_con_nf": {
+          "ZF.Beth.pure_bounded_model": 2,
+          "ZF.Code.pure_soundness": 3
+        },
+        "ZF.Code.Route.pure_assembly": {
+          "ZF.Restore.realize": 3
+        },
+        "ZF.Code.Route.zfc_all_bounds": {
+          "ZF.Code.Route.pure_assembly": 1,
+          "ZF.Code.Route.pure_transfer": 2,
+          "ZF.Code.pure_soundness": 6,
+          "ZF.Code.Route.pure_assembly_to_tangled": 4
+        },
+        "ZF.Beth.pure_construction": {
+          "ZF.Restore.realize": 4
+        },
+        "ZF.Beth.pure_bounded_model": {
+          "ZF.Beth.pure_construction": 1
+        },
+        "ZF.Beth.zfc_no_nf_refutation": {
+          "ZF.Beth.pure_bounded_model": 1
+        }
+      }
+    },
+    "prop87": {
+      "title": "Proposition 8.7",
+      "conclusionLabel": "Agreement of sizes",
+      "statement": "Proposition 8.7 · The two constructions agree on type sizes",
+      "root": "ZF.TypeCardinal.agreement",
+      "reachable": 8451,
+      "reachableTheorems": 4972,
+      "reachableProject": 184,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "foundations": [
+        [
+          "Classical.choose",
+          "Classical.indefiniteDescription"
+        ],
+        [
+          "Classical.indefiniteDescription",
+          "Classical.choice"
+        ],
+        [
+          "Direct.Realization.palette",
+          "propext"
+        ],
+        [
+          "Direct.realRays",
+          "Classical.choose"
+        ],
+        [
+          "Direct.realRays",
+          "Direct.Realization.palette"
+        ],
+        [
+          "Ordinal.addMonoidWithOne",
+          "Ordinal.addMonoidWithOne._proof_6"
+        ],
+        [
+          "Ordinal.addMonoidWithOne._proof_6",
+          "Quot.sound"
+        ],
+        [
+          "ZF.TypeCardinal.agreement",
+          "Direct.realRays"
+        ],
+        [
+          "ZF.TypeCardinal.agreement",
+          "Ordinal.addMonoidWithOne"
+        ]
+      ],
+      "milestones": [
+        "ZF.TypeCardinal.proposition_8_7",
+        "Direct.Realization.proposition_8_7",
+        "ZF.TypeCardinal.palette_card",
+        "ZF.TypeCardinal.slice_card",
+        "ZF.TypeCardinal.carrier_card",
+        "Direct.Realization.card_palette",
+        "Direct.Realization.card_slice",
+        "Direct.Realization.card_vertices"
+      ],
+      "overview": [
+        [
+          "ZF.TypeCardinal.agreement",
+          "ZF.TypeCardinal.proposition_8_7"
+        ],
+        [
+          "ZF.TypeCardinal.agreement",
+          "Direct.Realization.proposition_8_7"
+        ],
+        [
+          "ZF.TypeCardinal.proposition_8_7",
+          "ZF.TypeCardinal.carrier_card"
+        ],
+        [
+          "Direct.Realization.proposition_8_7",
+          "Direct.Realization.card_vertices"
+        ],
+        [
+          "ZF.TypeCardinal.slice_card",
+          "ZF.TypeCardinal.palette_card"
+        ],
+        [
+          "ZF.TypeCardinal.carrier_card",
+          "ZF.TypeCardinal.slice_card"
+        ],
+        [
+          "Direct.Realization.card_slice",
+          "Direct.Realization.card_palette"
+        ],
+        [
+          "Direct.Realization.card_vertices",
+          "Direct.Realization.card_slice"
+        ]
+      ],
+      "lengths": {
+        "ZF.TypeCardinal.agreement": {
+          "ZF.TypeCardinal.proposition_8_7": 1,
+          "Direct.Realization.proposition_8_7": 1
+        },
+        "ZF.TypeCardinal.proposition_8_7": {
+          "ZF.TypeCardinal.carrier_card": 1
+        },
+        "Direct.Realization.proposition_8_7": {
+          "Direct.Realization.card_vertices": 1
+        },
+        "ZF.TypeCardinal.slice_card": {
+          "ZF.TypeCardinal.palette_card": 2
+        },
+        "ZF.TypeCardinal.carrier_card": {
+          "ZF.TypeCardinal.slice_card": 1
+        },
+        "Direct.Realization.card_slice": {
+          "Direct.Realization.card_palette": 3
+        },
+        "Direct.Realization.card_vertices": {
+          "Direct.Realization.card_slice": 1
+        }
+      }
+    },
+    "types": {
+      "title": "TTT · exact size",
+      "conclusionLabel": "TTT on ℶ(ω · 2)",
+      "statement": "The common type before Transfer has size ℶ(ω · 2)",
+      "root": "Direct.ttt_exact_cardinality",
+      "reachable": 11405,
+      "reachableTheorems": 7093,
+      "reachableProject": 676,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "foundations": [
+        [
+          "Cardinal.mk_congr",
+          "Quot.sound"
+        ],
+        [
+          "Direct.Atlas.windows",
+          "propext"
+        ],
+        [
+          "Direct.Rays.charts",
+          "Classical.choice"
+        ],
+        [
+          "Direct.Rays.membership",
+          "Direct.Rays.charts"
+        ],
+        [
+          "Direct.Rays.tangled",
+          "Direct.Atlas.windows"
+        ],
+        [
+          "Direct.Realization.card_vertices",
+          "Cardinal.mk_congr"
+        ],
+        [
+          "Direct.ttt_exact_cardinality",
+          "Direct.Rays.membership"
+        ],
+        [
+          "Direct.ttt_exact_cardinality",
+          "Direct.Rays.tangled"
+        ],
+        [
+          "Direct.ttt_exact_cardinality",
+          "Direct.Realization.card_vertices"
+        ]
+      ],
+      "milestones": [
+        "Direct.Rays.tangled",
+        "Direct.Realization.graph",
+        "Direct.Atlas.windows",
+        "Direct.Intertwines.lifts",
+        "Direct.Rays.matchRanks",
+        "Direct.Realization.card_vertices",
+        "Direct.Realization.card_slice",
+        "Direct.Realization.card_palette"
+      ],
+      "overview": [
+        [
+          "Direct.ttt_exact_cardinality",
+          "Direct.Rays.tangled"
+        ],
+        [
+          "Direct.ttt_exact_cardinality",
+          "Direct.Realization.graph"
+        ],
+        [
+          "Direct.ttt_exact_cardinality",
+          "Direct.Realization.card_vertices"
+        ],
+        [
+          "Direct.Rays.tangled",
+          "Direct.Atlas.windows"
+        ],
+        [
+          "Direct.Rays.tangled",
+          "Direct.Rays.matchRanks"
+        ],
+        [
+          "Direct.Atlas.windows",
+          "Direct.Intertwines.lifts"
+        ],
+        [
+          "Direct.Realization.card_vertices",
+          "Direct.Realization.card_slice"
+        ],
+        [
+          "Direct.Realization.card_slice",
+          "Direct.Realization.card_palette"
+        ]
+      ],
+      "lengths": {
+        "Direct.ttt_exact_cardinality": {
+          "Direct.Rays.tangled": 1,
+          "Direct.Realization.graph": 2,
+          "Direct.Realization.card_vertices": 1
+        },
+        "Direct.Rays.tangled": {
+          "Direct.Atlas.windows": 1,
+          "Direct.Rays.matchRanks": 2
+        },
+        "Direct.Atlas.windows": {
+          "Direct.Intertwines.lifts": 5
+        },
+        "Direct.Realization.card_vertices": {
+          "Direct.Realization.card_slice": 1
+        },
+        "Direct.Realization.card_slice": {
+          "Direct.Realization.card_palette": 3
+        }
+      }
+    }
+  },
+  "sha256": "f8c8dac8ddf8b7eccbc62046cdb1e6a8fe8b69fda21841998cadd49e848cdd10"
+}

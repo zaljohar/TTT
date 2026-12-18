@@ -1,4 +1,0 @@
-leanchecker-paranoid exit=0 seconds=12.5
-tool_sha256 cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6
-input_sha256 7eeee39d570b6d5fab2b10269cc6f0f9010c9843d08122931c225f0ad2353998
-Lean default kernel accepts the solution

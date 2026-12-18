@@ -1,7 +1,0 @@
-nanoda_bin exit=101 seconds=6.7
-tool_sha256 8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8
-input_sha256 fb4986e7f3c880d3b7e619596245a6c7bf4ab65555fcf5716f08670a95d234c5
-
-thread 'main' (26) panicked at src/tc.rs:955:71:
-assertion failed: self.def_eq(u, v)
-note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

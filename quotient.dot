@@ -1,0 +1,24 @@
+digraph proof {
+graph [bgcolor="#f7faf9", margin=0, pad=.32, ranksep=.32, nodesep=.24, labelloc=t, fontname="DejaVu Sans", fontsize=16, fontcolor="#163c39", label="From TTT to NF by a quotient of local functions\n "]
+node [shape=box, style="rounded,filled", penwidth=1.15, color="#9abaaf", fillcolor="#ffffff", fontname="DejaVu Sans", fontsize=12, fontcolor="#144d42", margin=".17,.11"]
+edge [arrowsize=.64, color="#5f8584", fontcolor="#496d6e", fontsize=9, fontname="DejaVu Sans"]
+n0 [label="Con(NF) by quotient" tooltip="Direct.nf_consistent" fillcolor="#123f39" color="#123f39" fontcolor="#ffffff" fontsize=14 URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Model.lean#L26" target="_blank"]
+n1 [label="An infinite NF model" tooltip="Direct.nf_exists" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Model.lean#L19" target="_blank"]
+n2 [label="Soundness of deduction" tooltip="Direct.DB.Derives.sound" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Calculus.lean#L135" target="_blank"]
+n3 [label="An infinite TTT model" tooltip="Direct.ttt_exists" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Model.lean#L13" target="_blank"]
+n4 [label="Cylinder quotient" tooltip="Direct.nf_of_ttt" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Collapse.lean#L341" target="_blank"]
+n5 [label="Tangled type theory" tooltip="Direct.Rays.tangled" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Assembly.lean#L104" target="_blank"]
+n6 [label="Coloured ray graph" tooltip="Direct.Realization.graph" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Rays.lean#L63" target="_blank"]
+n7 [label="Restore missing tiers" tooltip="Direct.Atlas.windows" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Restoration.lean#L117" target="_blank"]
+n8 [label="Match supported ranks" tooltip="Direct.Rays.matchRanks" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Matching.lean#L135" target="_blank"]
+n9 [label="Iterate set images" tooltip="Direct.Intertwines.lifts" URL="https://github.com/zaljohar/TTT/blob/0fa7a2ef69ebe38282af579005bb9f58635ff51b/Direct/Lifts.lean#L49" target="_blank"]
+n0 -> n1
+n0 -> n2 [label=" 2 steps" style=dashed]
+n1 -> n3
+n1 -> n4
+n3 -> n5
+n3 -> n6 [label=" 2 steps" style=dashed]
+n5 -> n7
+n5 -> n8 [label=" 2 steps" style=dashed]
+n7 -> n9 [label=" 5 steps" style=dashed]
+}

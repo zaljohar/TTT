@@ -1,5 +1,0 @@
-con-leche exit=0 seconds=19.0
-tool_sha256 a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193
-input_sha256 7eeee39d570b6d5fab2b10269cc6f0f9010c9843d08122931c225f0ad2353998
-con-leche: accepted 12165 declarations (--verified)
-con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)

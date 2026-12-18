@@ -1,4 +1,0 @@
-'GraphStages.raw_uncountable' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GraphStages.raw_restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GraphStages.shifted_restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GraphStages.no_relabelling' depends on axioms: [propext, Classical.choice, Quot.sound]

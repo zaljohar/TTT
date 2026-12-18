@@ -1,6 +1,0 @@
-con-ron --verified --jobs=4 INPUT.ndjson
-input_sha256=6d467272b4e39e67770bee491c8a2cd5a46c247dffbfa101c04825afccf3e338
-con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
-con-ron: declined: nonstandard structural Nat operation [at def Nat.ble, fold position 127] (--verified) t=0.322s
-exit_code=2
-elapsed_seconds=0

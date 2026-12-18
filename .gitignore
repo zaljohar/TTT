@@ -1,7 +1,0 @@
-.lake/
-*.olean
-*.ilean
-*.trace
-*.olean.*
-*.c
-recheck.*/

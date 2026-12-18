@@ -1,6 +1,0 @@
-'Reductions.local_not_global' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Reductions.cylinder_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Reductions.two_reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Reductions.unique_shift' depends on axioms: [Quot.sound]
-'Reductions.wrong_shift_changes_link' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Reductions.integer_labels' depends on axioms: [propext, Classical.choice, Quot.sound]

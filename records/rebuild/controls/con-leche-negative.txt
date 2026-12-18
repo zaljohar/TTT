@@ -1,5 +1,0 @@
-con-leche exit=1 seconds=11.6
-tool_sha256 a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193
-input_sha256 fb4986e7f3c880d3b7e619596245a6c7bf4ab65555fcf5716f08670a95d234c5
-con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
-con-leche: invalid: type mismatch in theorem Direct.end_to_end [at theorem Direct.end_to_end, fold position 12194] (--verified) t=11.5s

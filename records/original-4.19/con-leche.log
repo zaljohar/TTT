@@ -1,6 +1,0 @@
-con-leche --verified --jobs=4 INPUT.ndjson
-input_sha256=6d467272b4e39e67770bee491c8a2cd5a46c247dffbfa101c04825afccf3e338
-con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
-con-leche: not implemented yet: nonstandard structural Nat operation (Nat.ble) [at def Nat.ble, fold position 127] (--verified) t=0.5s
-exit_code=2
-elapsed_seconds=1

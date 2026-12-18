@@ -1,7 +1,0 @@
-'GraphSemantics.empty_control' does not depend on any axioms
-'GraphSemantics.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GraphSemantics.unique_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GraphSemantics.reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GraphSemantics.negative_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GraphSemantics.unique_restoration' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GraphSemantics.shared' depends on axioms: [propext, Classical.choice, Quot.sound]

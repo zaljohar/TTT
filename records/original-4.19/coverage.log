@@ -1,8 +1,0 @@
-Header {'meta': {'lean': {'version': '4.19.0', 'githash': '6caaee842e9495688c1567e78c0e68dbb96942aa'}, 'format': {'version': '3.1.0'}, 'exporter': {'version': '3.1.0', 'name': 'lean4export'}}}
-SHA256 6d467272b4e39e67770bee491c8a2cd5a46c247dffbfa101c04825afccf3e338
-Occurrences 1510 excluding duplicate generated names 1494
-Local 1494 {'def': 415, 'recs': 24, 'thm': 969, 'ctors': 62, 'types': 24}
-All 10726 {'types': 340, 'ctors': 413, 'recs': 342, 'def': 2986, 'thm': 6637, 'quot': 4, 'axiom': 3, 'opaque': 1}
-Axioms ['Classical.choice', 'Quot.sound', 'propext']
-All 27 targets present as theorems, all safe local names present, no extra Direct declarations.
-PASS

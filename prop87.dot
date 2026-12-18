@@ -1,0 +1,22 @@
+digraph proof {
+graph [bgcolor="#f7faf9", margin=0, pad=.32, ranksep=.32, nodesep=.24, labelloc=t, fontname="DejaVu Sans", fontsize=16, fontcolor="#163c39", label="Proposition 8.7 · The two constructions agree on type sizes\n "]
+node [shape=box, style="rounded,filled", penwidth=1.15, color="#9abaaf", fillcolor="#ffffff", fontname="DejaVu Sans", fontsize=12, fontcolor="#144d42", margin=".17,.11"]
+edge [arrowsize=.64, color="#5f8584", fontcolor="#496d6e", fontsize=9, fontname="DejaVu Sans"]
+n0 [label="Agreement of cardinalities" tooltip="ZF.TypeCardinal.agreement" fillcolor="#123f39" color="#123f39" fontcolor="#ffffff" fontsize=14 URL="https://github.com/zaljohar/TTT/blob/093ea2c23c3564eef10f3ba5536e7b3da77e7e22/zfc/Prop87.lean#L9" target="_blank"]
+n1 [label="Set-coded carrier" tooltip="ZF.TypeCardinal.proposition_8_7" URL="https://github.com/zaljohar/TTT/blob/093ea2c23c3564eef10f3ba5536e7b3da77e7e22/zfc/Prop87/Results.lean#L17" target="_blank"]
+n2 [label="Direct carrier" tooltip="Direct.Realization.proposition_8_7" URL="https://github.com/zaljohar/TTT/blob/093ea2c23c3564eef10f3ba5536e7b3da77e7e22/zfc/Prop87/Direct.lean#L109" target="_blank"]
+n3 [label="Size of the union" tooltip="ZF.TypeCardinal.carrier_card" URL="https://github.com/zaljohar/TTT/blob/093ea2c23c3564eef10f3ba5536e7b3da77e7e22/zfc/Prop87/Count.lean#L110" target="_blank"]
+n4 [label="All typed vertices" tooltip="Direct.Realization.card_vertices" URL="https://github.com/zaljohar/TTT/blob/093ea2c23c3564eef10f3ba5536e7b3da77e7e22/zfc/Prop87/Direct.lean#L99" target="_blank"]
+n5 [label="Slice sizes" tooltip="ZF.TypeCardinal.slice_card" URL="https://github.com/zaljohar/TTT/blob/093ea2c23c3564eef10f3ba5536e7b3da77e7e22/zfc/Prop87/Count.lean#L97" target="_blank"]
+n6 [label="Palette size" tooltip="ZF.TypeCardinal.palette_card" URL="https://github.com/zaljohar/TTT/blob/093ea2c23c3564eef10f3ba5536e7b3da77e7e22/zfc/Prop87/Count.lean#L59" target="_blank"]
+n7 [label="Time fibres" tooltip="Direct.Realization.card_slice" URL="https://github.com/zaljohar/TTT/blob/093ea2c23c3564eef10f3ba5536e7b3da77e7e22/zfc/Prop87/Direct.lean#L96" target="_blank"]
+n8 [label="Palette of the graph" tooltip="Direct.Realization.card_palette" URL="https://github.com/zaljohar/TTT/blob/093ea2c23c3564eef10f3ba5536e7b3da77e7e22/zfc/Prop87/Direct.lean#L41" target="_blank"]
+n0 -> n1
+n0 -> n2
+n1 -> n3
+n2 -> n4
+n5 -> n6 [label=" 2 steps" style=dashed]
+n3 -> n5
+n7 -> n8 [label=" 3 steps" style=dashed]
+n4 -> n7
+}
