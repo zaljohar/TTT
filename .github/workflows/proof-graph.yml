@@ -1,0 +1,81 @@
+name: TTT proof graph
+on:
+  push:
+    branches: [main]
+    paths: ['tools/proofgraph/**', '.github/workflows/proof-graph.yml', 'Direct.lean', 'Direct/**', 'lean-toolchain', 'lake-manifest.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ttt-proof-graph
+  cancel-in-progress: false
+jobs:
+  graph:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: '3'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: zfc
+          path: checked
+          persist-credentials: false
+      - name: Verify source agreement and record both revisions
+        run: |
+          set -euo pipefail
+          sha256sum --quiet -c SHA256SUMS
+          diff -qr Direct checked/zfc/Direct
+          for f in Direct.lean lean-toolchain lake-manifest.json; do cmp "$f" "checked/zfc/$f"; done
+          mkdir -p "$RUNNER_TEMP/graph"
+          git rev-parse HEAD > "$RUNNER_TEMP/graph/main.rev"
+          git -C checked rev-parse HEAD > "$RUNNER_TEMP/graph/zfc.rev"
+          cat "$RUNNER_TEMP"/graph/*.rev
+      - name: Install Lean and the pinned Graphviz renderer
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          npm ci --prefix tools/proofgraph --ignore-scripts --no-fund --no-audit
+          cp tools/proofgraph/node_modules/@viz-js/viz/dist/viz-global.js "$RUNNER_TEMP/graph/viz.js"
+      - name: Load Lean 4.36 and the pinned Mathlib cache
+        working-directory: checked/zfc
+        run: |
+          set -euo pipefail
+          lean --version
+          echo "$(lean --print-prefix)/bin" >> "$GITHUB_PATH"
+          lake exe cache get $(awk '$1=="import" && $2 ~ /^Mathlib\./ {print $2}' Direct/*.lean ZF/*.lean Prop87/*.lean | sort -u)
+      - name: Build all proof modules and export the declaration graph
+        working-directory: checked/zfc
+        run: bash ../../tools/proofgraph/export.sh "$RUNNER_TEMP/graph"
+      - name: Compare every reference against the independent export
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/graph"
+          python3 tools/proofgraph/verify_export.py "$d/safe.ndjson" "$d/rows.ndjson" | tee "$d/verification.json"
+      - name: Retain proof graph evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: TTT-graph-evidence
+          path: ${{ runner.temp }}/graph/
+          if-no-files-found: error
+          retention-days: 90
+  pages-status:
+    permissions:
+      pages: read
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the repository's Pages publishing mode
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/pages" --jq '[.build_type,.html_url] | join(" ")'; then
+            echo 'Pages site configured'
+          else
+            echo 'Pages has not been enabled or its configuration is unavailable.'
+          fi
