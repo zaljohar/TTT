@@ -16,10 +16,10 @@ jobs:
     env:
       LEAN_NUM_THREADS: '3'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: zfc
           path: checked
@@ -56,26 +56,56 @@ jobs:
           set -euo pipefail
           d="$RUNNER_TEMP/graph"
           python3 tools/proofgraph/verify_export.py "$d/safe.ndjson" "$d/rows.ndjson" | tee "$d/verification.json"
+      - name: Render the explorer, the source-linked SVGs and the offline edition
+        run: |
+          set -euo pipefail
+          if ! command -v dot >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y graphviz
+          fi
+          python3 tools/proofgraph/generate.py --data "$RUNNER_TEMP/graph" --out site
+      - name: Exercise the standalone file in an offline browser
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/pw"
+          "$RUNNER_TEMP/pw/bin/python" -m pip install -q playwright==1.55.0
+          CHROMIUM=$(command -v google-chrome) "$RUNNER_TEMP/pw/bin/python" tools/proofgraph/smoke.py site/TTT-Proof-Explorer.html
+      - name: Save the tested explorer
+        uses: actions/upload-artifact@v6
+        with:
+          name: TTT-proof-explorer
+          path: site/
+          if-no-files-found: error
+          retention-days: 90
       - name: Retain proof graph evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: TTT-graph-evidence
           path: ${{ runner.temp }}/graph/
           if-no-files-found: error
           retention-days: 90
-  pages-status:
-    permissions:
-      pages: read
-      contents: read
+
+  published:
+    name: Check the published graph in Chrome
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
-      - name: Check the repository's Pages publishing mode
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: tools/proofgraph
+      - name: Check all seven views and save a screenshot of each
         run: |
-          if gh api "repos/$GITHUB_REPOSITORY/pages" --jq '[.build_type,.html_url] | join(" ")'; then
-            echo 'Pages site configured'
-          else
-            echo 'Pages has not been enabled or its configuration is unavailable.'
-          fi
+          set -euo pipefail
+          mkdir previews
+          python3 -m venv "$RUNNER_TEMP/pw"
+          "$RUNNER_TEMP/pw/bin/python" -m pip install -q playwright==1.55.0
+          export CHROMIUM=$(command -v google-chrome) SCREENSHOTS=previews
+          "$RUNNER_TEMP/pw/bin/python" tools/proofgraph/smoke.py https://zaljohar.github.io/TTT/
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: TTT-graph-previews
+          path: previews/
+          retention-days: 30

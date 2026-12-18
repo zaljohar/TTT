@@ -1,0 +1,312 @@
+{
+  "notes": {
+    "Direct.end_to_end": {
+      "title": "TTT and Con(NF)",
+      "description": "One family on the natural numbers realizes TTT, all finite restrictions and a type shift yielding an NF model and consistency."
+    },
+    "Direct.nat_models": {
+      "title": "One countable carrier",
+      "description": "Transport the shifted model to the natural numbers and verify NF in both the named and de Bruijn presentations."
+    },
+    "Direct.TTT.restrict": {
+      "title": "Finite selections",
+      "description": "Restrict the same relations to any increasing finite selection of tiers at each formula bound."
+    },
+    "Direct.DB.Derives.sound": {
+      "title": "Soundness of deduction",
+      "description": "Induction on NF deductions shows that every conclusion holds in each model satisfying its premises."
+    },
+    "Direct.shift_model": {
+      "title": "Ramsey and type shift",
+      "description": "Ramsey ambiguity, a saturated ultrapower and a back-and-forth argument yield a countable TTT model with a shift."
+    },
+    "Direct.erase_types": {
+      "title": "Erase the types",
+      "description": "Use the shift to read typed membership as an untyped NF relation and transfer stratified comprehension."
+    },
+    "Direct.Rays.tangled": {
+      "title": "Tangled type theory",
+      "description": "For any ray system satisfying the graph and size hypotheses, the fixed membership links satisfy TTT."
+    },
+    "Direct.Atlas.windows": {
+      "title": "Restore missing tiers",
+      "description": "Restoring gaps realizes each finite segment of an increasing selection with one coordinate map at every shared tier."
+    },
+    "Direct.Intertwines.lifts": {
+      "title": "Iterate set images",
+      "description": "An equivariant bijection extends through successive supported powers while preserving membership between adjacent ranks."
+    },
+    "Direct.Rays.matchRanks": {
+      "title": "Match supported ranks",
+      "description": "Matching orbit multiplicities for each stabilizer gives an equivariant bijection across a skipped interval starting above zero."
+    },
+    "Direct.Realization.graph": {
+      "title": "Coloured ray graph",
+      "description": "Verify the extension and symmetry laws for the concrete graph used to instantiate the abstract ray construction."
+    },
+    "Direct.nf_consistent": {
+      "title": "Con(NF) by quotient",
+      "description": "The separate quotient route rules out a derivation of falsity from the empty context by model soundness."
+    },
+    "Direct.nf_exists": {
+      "title": "An infinite NF model",
+      "description": "Apply the cylinder reduction to the concrete TTT model and verify the de Bruijn formulation of NF."
+    },
+    "Direct.ttt_exists": {
+      "title": "An infinite TTT model",
+      "description": "Instantiate the ray construction on the concrete graph to obtain a single infinite model of TTT."
+    },
+    "Direct.nf_of_ttt": {
+      "title": "Cylinder quotient",
+      "description": "From a nonempty TTT structure, take an ultrafilter quotient of functions depending on finitely many stream coordinates to obtain NF."
+    },
+    "ZF.Ray.upward": {
+      "title": "Coloured graph",
+      "description": "Build a homogeneous graph with an upward shift and a full carrier in each colour class."
+    },
+    "ZF.Estimate.both": {
+      "title": "Rank and gap estimates",
+      "description": "Bound the supported ranks and match stabilizer multiplicities across gaps between selected types."
+    },
+    "ZF.Restore.realize": {
+      "title": "Simultaneous membership",
+      "description": "Choose one family of membership relations that realizes every internally finite selection of types."
+    },
+    "ZF.Code.pure_soundness": {
+      "title": "Internal NF soundness",
+      "description": "Prove in ZFC that the existence of an internal NF model implies the formal consistency sentence."
+    },
+    "ZF.Code.Route.pure_assembly": {
+      "title": "Assembly",
+      "description": "Derive the sentence asserting that the graph and tower data admit compatible membership links."
+    },
+    "ZF.Code.Route.pure_assembly_to_tangled": {
+      "title": "From Assembly to TTT",
+      "description": "Use the graph laws and Assembly to obtain a tangled type model within ZFC."
+    },
+    "ZF.Code.Route.pure_transfer": {
+      "title": "Transfer",
+      "description": "Derive a simultaneous type shift from a tangled model using the quotient of local functions on streams."
+    },
+    "ZF.Code.Route.zfc_con_nf": {
+      "title": "Consistency by transfer",
+      "description": "Discharge Assembly and Transfer to derive the NF consistency sentence in first-order ZFC."
+    },
+    "ZF.Code.Route.zfc_all_bounds": {
+      "title": "Every internal depth",
+      "description": "Rule out NF refutations uniformly at all natural depths internal to the ambient model."
+    },
+    "ZF.Beth.pure_construction": {
+      "title": "Four power-set blocks",
+      "description": "Bound the graph, towers, transfer data, NF model and least proof database in the fourth block."
+    },
+    "ZF.Beth.pure_bounded_model": {
+      "title": "Bounded NF model",
+      "description": "Extract an internal NF model with a hereditary size bound on its coded data."
+    },
+    "ZF.zfc_proves_con_nf": {
+      "title": "ZFC proves Con(NF)",
+      "description": "Apply internal soundness to the bounded model to derive the closed NF consistency sentence."
+    },
+    "ZF.end_to_end": {
+      "title": "Joint certificate",
+      "description": "Combine Assembly, Transfer, the bounded construction and model, consistency, absence of refutations and all depth bounds."
+    },
+    "ZF.TypeCardinal.proposition_8_7": {
+      "title": "Set-coded carrier",
+      "description": "Compute the exact cardinalities of the palette, each time slice and the whole carrier in ordinary sets."
+    },
+    "Direct.Realization.proposition_8_7": {
+      "title": "Direct carrier",
+      "description": "Compute the same three cardinalities for the concrete types of the Direct construction."
+    },
+    "ZF.TypeCardinal.agreement": {
+      "title": "Agreement of cardinalities",
+      "description": "The two implementations agree on the palette, corresponding slices and the common carrier of size ℶ(ω·2) before Transfer."
+    },
+    "ZF.TypeCardinal.palette_card": {
+      "title": "Palette size",
+      "description": "The countable union of the extra colour families has cardinality ℶω."
+    },
+    "ZF.TypeCardinal.slice_card": {
+      "title": "Slice sizes",
+      "description": "For time t the slice has cardinality ℶ(ω + t)."
+    },
+    "ZF.TypeCardinal.carrier_card": {
+      "title": "Size of the union",
+      "description": "The supremum of the slice sizes is ℶ(ω · 2)."
+    },
+    "Direct.Realization.card_palette": {
+      "title": "Palette of the graph",
+      "description": "Count the colours of the concrete graph."
+    },
+    "Direct.Realization.card_slice": {
+      "title": "Time fibres",
+      "description": "Compute each fibre of the time map by counting addresses and their subsets."
+    },
+    "Direct.Realization.card_vertices": {
+      "title": "All typed vertices",
+      "description": "Count every vertex by summing the sizes of the time fibres."
+    },
+    "Direct.ttt_exact_cardinality": {
+      "title": "TTT with exact size",
+      "description": "The concrete membership family satisfies TTT on a domain of cardinality ℶ(ω · 2)."
+    },
+    "Direct.rank_exact_cardinality": {
+      "title": "All supported ranks",
+      "description": "Every admissible supported rank has the same cardinality as the common carrier."
+    },
+    "ZF.TypeCardinal.read_construction": {
+      "title": "Read the witness",
+      "description": "Under the interpretation hypotheses, recover the two-block size and the four-block bound for the same construction."
+    },
+    "ZF.TypeCardinal.comparison": {
+      "title": "Strict bounds",
+      "description": "Compare the exact carrier size with the four-block bound and ℶ at the first uncountable ordinal."
+    },
+    "ZF.Beth.pure_nf_model": {
+      "title": "Internal NF model",
+      "description": "Obtain an internal model of NF from the bounded witness."
+    },
+    "ZF.Beth.zfc_con_nf": {
+      "title": "Apply soundness",
+      "description": "Combine the internal model with the theorem of internal soundness."
+    },
+    "Direct.realRays": {
+      "title": "Concrete rays",
+      "description": "Combine the concrete graph with its size and symmetry properties."
+    },
+    "ZF.Orbit.lift": {
+      "title": "Transport set images",
+      "description": "Lift an equivariant bijection one rank by direct image on supported subsets."
+    },
+    "Direct.Coding.exact_stabilizer": {
+      "title": "Exact stabilizers",
+      "description": "Code finite supports so that the resulting subset has the specified stabilizer."
+    },
+    "ZF.Beth.zfc_no_nf_refutation": {
+      "title": "No NF refutation",
+      "description": "Derive the sentence ruling out a formal refutation."
+    }
+  },
+  "routes": {
+    "direct": {
+      "title": "Direct proof",
+      "conclusionLabel": "TTT and Con(NF)",
+      "statement": "A countable tangled model and the consistency of NF",
+      "root": "Direct.end_to_end",
+      "steps": [
+        "Direct.nat_models",
+        "Direct.TTT.restrict",
+        "Direct.DB.Derives.sound",
+        "Direct.shift_model",
+        "Direct.erase_types",
+        "Direct.Rays.tangled",
+        "Direct.Atlas.windows",
+        "Direct.Intertwines.lifts",
+        "Direct.Rays.matchRanks",
+        "Direct.Realization.graph",
+        "Direct.Coding.exact_stabilizer"
+      ]
+    },
+    "quotient": {
+      "title": "Direct · quotient",
+      "conclusionLabel": "Con(NF)",
+      "statement": "From TTT to NF by a quotient of local functions",
+      "root": "Direct.nf_consistent",
+      "steps": [
+        "Direct.nf_exists",
+        "Direct.ttt_exists",
+        "Direct.nf_of_ttt",
+        "Direct.DB.Derives.sound",
+        "Direct.Rays.tangled",
+        "Direct.Atlas.windows",
+        "Direct.Intertwines.lifts",
+        "Direct.Rays.matchRanks",
+        "Direct.Realization.graph"
+      ]
+    },
+    "zfc": {
+      "title": "ZFC · bounded proof",
+      "conclusionLabel": "ZFC ⊢ Con(NF)",
+      "statement": "ZFC proves the consistency of NF via a bounded model",
+      "root": "ZF.zfc_proves_con_nf",
+      "steps": [
+        "ZF.Beth.zfc_con_nf",
+        "ZF.Beth.pure_bounded_model",
+        "ZF.Beth.pure_construction",
+        "ZF.Code.pure_soundness",
+        "ZF.Ray.upward",
+        "ZF.Estimate.both",
+        "ZF.Restore.realize",
+        "ZF.Orbit.lift"
+      ]
+    },
+    "assembly": {
+      "title": "ZFC · Assembly and Transfer",
+      "conclusionLabel": "ZFC ⊢ Con(NF)",
+      "statement": "ZFC proves the consistency of NF via Assembly and Transfer",
+      "root": "ZF.Code.Route.zfc_con_nf",
+      "steps": [
+        "ZF.Code.Route.pure_assembly",
+        "ZF.Code.Route.pure_assembly_to_tangled",
+        "ZF.Code.Route.pure_transfer",
+        "ZF.Code.pure_soundness",
+        "ZF.Ray.upward",
+        "ZF.Estimate.both",
+        "ZF.Restore.realize",
+        "ZF.Orbit.lift"
+      ]
+    },
+    "joint": {
+      "title": "ZFC · joint theorem",
+      "conclusionLabel": "Joint ZFC theorem",
+      "statement": "The ZFC derivations and the internal depth bounds",
+      "root": "ZF.end_to_end",
+      "steps": [
+        "ZF.zfc_proves_con_nf",
+        "ZF.Code.Route.pure_assembly",
+        "ZF.Code.Route.pure_transfer",
+        "ZF.Code.Route.zfc_all_bounds",
+        "ZF.Beth.pure_construction",
+        "ZF.Beth.pure_bounded_model",
+        "ZF.Code.pure_soundness",
+        "ZF.Code.Route.pure_assembly_to_tangled",
+        "ZF.Restore.realize",
+        "ZF.Beth.zfc_no_nf_refutation"
+      ]
+    },
+    "prop87": {
+      "title": "Proposition 8.7",
+      "conclusionLabel": "Agreement of sizes",
+      "statement": "Proposition 8.7 · The two constructions agree on type sizes",
+      "root": "ZF.TypeCardinal.agreement",
+      "steps": [
+        "ZF.TypeCardinal.proposition_8_7",
+        "Direct.Realization.proposition_8_7",
+        "ZF.TypeCardinal.palette_card",
+        "ZF.TypeCardinal.slice_card",
+        "ZF.TypeCardinal.carrier_card",
+        "Direct.Realization.card_palette",
+        "Direct.Realization.card_slice",
+        "Direct.Realization.card_vertices"
+      ]
+    },
+    "types": {
+      "title": "TTT · exact size",
+      "conclusionLabel": "TTT on ℶ(ω · 2)",
+      "statement": "The common type before Transfer has size ℶ(ω · 2)",
+      "root": "Direct.ttt_exact_cardinality",
+      "steps": [
+        "Direct.Rays.tangled",
+        "Direct.Realization.graph",
+        "Direct.Atlas.windows",
+        "Direct.Intertwines.lifts",
+        "Direct.Rays.matchRanks",
+        "Direct.Realization.card_vertices",
+        "Direct.Realization.card_slice",
+        "Direct.Realization.card_palette"
+      ]
+    }
+  }
+}
