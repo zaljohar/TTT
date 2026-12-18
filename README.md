@@ -2,6 +2,14 @@
 
 Start with **AUDIT.md** for the verdict and qualifications. **Direct.lean** contains the joint theorem `Direct.end_to_end`. The evidence is under **records/**. The project pins Lean 4.36.0 and Mathlib v4.36.0. Keep `lake-manifest.json` unchanged.
 
+## [Explore the proof graph](https://zaljohar.github.io/TTT/)
+
+Start with [Direct.end_to_end](https://zaljohar.github.io/TTT/#overview), follow the [quotient proof](https://zaljohar.github.io/TTT/#quotient/overview), or [trace the Lean axioms](https://zaljohar.github.io/TTT/#foundation). For the internal ZFC proof, open the [bounded construction](https://zaljohar.github.io/TTT/#zfc/overview), [Assembly and Transfer](https://zaljohar.github.io/TTT/#assembly/overview) or the [joint theorem](https://zaljohar.github.io/TTT/#joint/overview). [Proposition 8.7](https://zaljohar.github.io/TTT/#prop87/overview) and the [exact type cardinality](https://zaljohar.github.io/TTT/#types/overview) have separate views.
+
+[![Direct proof from the joint theorem to set images and stabilizers](https://zaljohar.github.io/TTT/direct.svg)](https://zaljohar.github.io/TTT/#overview)
+
+Arrows point to dependencies. Select a numbered arrow in the explorer to expand the chain of direct references. Select a declaration for its Lean type and source, or use **Used by** to see which results depend on it. [Graph checks and reproduction](tools/proofgraph/) · [Offline ZIP](https://github.com/zaljohar/TTT/archive/refs/heads/gh-pages.zip) (extract and open `index.html`).
+
 ## Reproduce the run
 
 Use a fresh extraction on x86-64 Linux or a compatible Linux environment with Bash, Git, Python 3.10 or later, GNU coreutils, patch and elan. Run from the folder containing this README. The commands expect the full Lean distribution, including its bundled checker executables. Dependency and toolchain downloads require network access on first use. The full build needs several gigabytes of free space.

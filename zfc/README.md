@@ -11,6 +11,12 @@ theorem ZF.zfc_proves_con_nf :
 
 The repository root retains the original [Direct proof](../Direct.lean) and its own workflow. This subdirectory is a separate Lean project containing all 234 ZF modules. Its 44 Direct modules and pinned toolchain and dependency manifest match the parent project. The workflow checks their equality. Git stores their identical contents as shared objects.
 
+## [Explore the ZFC proof graph](https://zaljohar.github.io/TTT/#zfc/overview)
+
+Follow the [bounded proof](https://zaljohar.github.io/TTT/#zfc/overview), the [Assembly and Transfer derivation](https://zaljohar.github.io/TTT/#assembly/overview), or the [joint theorem and depth bounds](https://zaljohar.github.io/TTT/#joint/overview). Each numbered arrow expands into a chain of direct Lean references. The [foundation view](https://zaljohar.github.io/TTT/#zfc/foundation) traces the Lean axioms used by the formal derivation.
+
+[![Dependencies of the bounded ZFC consistency proof](https://zaljohar.github.io/TTT/zfc.svg)](https://zaljohar.github.io/TTT/#zfc/overview)
+
 ## Read the proof
 
 - [ProofRules](ZF/ProofRules.lean), [Theory](ZF/Theory.lean) and [TheoryPure](ZF/TheoryPure.lean) specify the Henkin proof predicate, axioms, and pure schemata with parameters. The derivation uses ordinary first-order ZFC. No inaccessible cardinal or existence of a ZFC model is a premise.
@@ -21,6 +27,8 @@ The repository root retains the original [Direct proof](../Direct.lean) and its 
 ## Proposition 8.7
 
 [![Proposition 8.7](https://github.com/zaljohar/TTT/actions/workflows/prop87.yml/badge.svg?branch=zfc)](https://github.com/zaljohar/TTT/actions/workflows/prop87.yml?query=branch%3Azfc)
+
+Explore [the two cardinality calculations](https://zaljohar.github.io/TTT/#prop87/overview) or [TTT on the exact carrier](https://zaljohar.github.io/TTT/#types/overview).
 
 The [supplement](Prop87.lean) proves the exact cardinality $\beth_{\omega\cdot 2}$ of each type in the concrete construction before Transfer. See [the set-coded calculation](Prop87/Results.lean), [the Direct realization](Prop87/Direct.lean) and [the eleven target statements](Prop87/Verify.lean). This external cardinal calculation is separate from the internal ZFC derivation. The four-block bound on the construction data remains unchanged.
 
